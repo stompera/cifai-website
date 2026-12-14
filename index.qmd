@@ -10,7 +10,7 @@ description: "Civic Financial Analysis with AI at Humboldt-Universität zu Berli
 ::: cover-grid
 # [CIFAI]{.initials} [**Civic Financial`<br>`{=html} Analysis with AI**.]{.fullname}
 
-![](assets/images/sculpture.svg){.sculpture width="1160" height="800" fig-alt="Möbius strip with AI neural network pattern"}
+![](assets/images/mobius_CIFAI.png){.sculpture width="1200" height="1039" fig-alt="Möbius strip made of letters, with CIFAI on its front bend"}
 :::
 
 ::: cover-foot
