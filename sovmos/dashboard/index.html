@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>SovMoS Dashboard – Sovereign Margins of Safety</title>
     <meta name="theme-color" content="#0a0a0a">
-    <!-- The CIFAI website's stylesheet: Space Grotesk, the dark gradient and the header.
+    <!-- The CIFAI website's stylesheet: PT Serif, the dark gradient and the header.
          Paths hold once the page is published as <website>/sovmos/dashboard/index.html. -->
-    <link rel="preload" href="../../assets/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/fonts/PTSerif-400-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../../styles.css">
     <style>
         /* Dark only, in the colours of the CIFAI website (styles.css) */
@@ -27,12 +27,19 @@
             --distressed: #f0656a;
             --shadow: none;
             --radius: 14px;
-            --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            --mono: "PT Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
             color-scheme: dark;
         }
 
         * {
             box-sizing: border-box
+        }
+
+        /* Form controls do not inherit the page font by default */
+        button,
+        input,
+        select {
+            font-family: inherit
         }
 
         html,
@@ -44,7 +51,7 @@
             min-height: 100vh;
             background: var(--gradient, var(--bg)) fixed;
             color: var(--ink);
-            font-family: "Space Grotesk", Arial, sans-serif;
+            font-family: "PT Serif", Georgia, serif;
             font-size: 14px;
             line-height: 1.45;
             -webkit-font-smoothing: antialiased
@@ -623,16 +630,15 @@
 
         .dash-head h1 {
             font-size: clamp(2.6rem, 5vw, 4.5rem);
-            font-weight: 600;
-            line-height: 1.04;
-            letter-spacing: -.06em
+            font-weight: 700;
+            line-height: 1.05;
+            letter-spacing: -.02em
         }
 
         .dash-head p {
             margin-top: 1rem;
+            font-family: var(--mono-font, monospace);
             font-size: .875rem;
-            font-weight: 500;
-            letter-spacing: .025em;
             color: var(--text, var(--muted))
         }
 

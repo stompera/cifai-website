@@ -1,0 +1,153 @@
+diff --git a/sovmos/dashboard/index.html b/sovmos/dashboard/index.html
+index 83eafb2..716d46f 100644
+--- a/sovmos/dashboard/index.html
++++ b/sovmos/dashboard/index.html
+@@ -6,9 +6,9 @@
+     <meta name="viewport" content="width=device-width, initial-scale=1">
+     <title>SovMoS Dashboard – Sovereign Margins of Safety</title>
+     <meta name="theme-color" content="#0a0a0a">
+-    <!-- The CIFAI website's stylesheet: Space Grotesk, the dark gradient and the header.
++    <!-- The CIFAI website's stylesheet: PT Serif, the dark gradient and the header.
+          Paths hold once the page is published as <website>/sovmos/dashboard/index.html. -->
+-    <link rel="preload" href="../../assets/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
++    <link rel="preload" href="../../assets/fonts/PTSerif-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+     <link rel="stylesheet" href="../../styles.css">
+     <style>
+         /* Dark only, in the colours of the CIFAI website (styles.css) */
+@@ -27,7 +27,7 @@
+             --distressed: #f0656a;
+             --shadow: none;
+             --radius: 14px;
+-            --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
++            --mono: "PT Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+             color-scheme: dark;
+         }
+ 
+@@ -35,6 +35,13 @@
+             box-sizing: border-box
+         }
+ 
++        /* Form controls do not inherit the page font by default */
++        button,
++        input,
++        select {
++            font-family: inherit
++        }
++
+         html,
+         body {
+             margin: 0
+@@ -44,7 +51,7 @@
+             min-height: 100vh;
+             background: var(--gradient, var(--bg)) fixed;
+             color: var(--ink);
+-            font-family: "Space Grotesk", Arial, sans-serif;
++            font-family: "PT Serif", Georgia, serif;
+             font-size: 14px;
+             line-height: 1.45;
+             -webkit-font-smoothing: antialiased
+@@ -623,16 +630,15 @@
+ 
+         .dash-head h1 {
+             font-size: clamp(2.6rem, 5vw, 4.5rem);
+-            font-weight: 600;
+-            line-height: 1.04;
+-            letter-spacing: -.06em
++            font-weight: 700;
++            line-height: 1.05;
++            letter-spacing: -.02em
+         }
+ 
+         .dash-head p {
+             margin-top: 1rem;
++            font-family: var(--mono-font, monospace);
+             font-size: .875rem;
+-            font-weight: 500;
+-            letter-spacing: .025em;
+             color: var(--text, var(--muted))
+         }
+ 
+diff --git a/sovmos/wiki/wiki.css b/sovmos/wiki/wiki.css
+index 6ef0507..758c5be 100644
+--- a/sovmos/wiki/wiki.css
++++ b/sovmos/wiki/wiki.css
+@@ -1,6 +1,6 @@
+ /* Styles of the SovMoS wiki pages on the CIFAI website.
+    scripts/export-quarto.py copies this file to <website>/sovmos/wiki/wiki.css.
+-   It builds on the website's styles.css: Space Grotesk, the dark gradient, white
++   It builds on the website's styles.css: PT Serif (PT Mono for labels), the dark gradient, white
+    headings, lilac text and thin rules; Quarto runs in minimal mode, so every
+    element of a wiki page is styled here. */
+ 
+@@ -19,9 +19,9 @@ body.wiki #title-block-header {
+ }
+ body.wiki #title-block-header .title {
+   font-size: clamp(2.6rem, 5vw, 4.5rem);
+-  font-weight: 600;
+-  line-height: 1.04;
+-  letter-spacing: -.06em;
++  font-weight: 700;
++  line-height: 1.05;
++  letter-spacing: -.02em;
+ }
+ body.wiki #title-block-header .description,
+ body.wiki #title-block-header .subtitle {
+@@ -43,15 +43,14 @@ body.wiki #title-block-header .subtitle {
+ .wiki-page ol,
+ .wiki-page blockquote { max-width: 46em; margin: 0 0 1.1em; }
+ .wiki-page li { margin-bottom: .4em; }
+-.wiki-page strong { color: var(--heading); font-weight: 600; }
++.wiki-page strong { color: var(--heading); font-weight: 700; }
+ 
+ /* The trail back to the collection and the wiki's start page */
+ .wiki-trail {
+   display: inline-block;
+   margin: 1.25rem 0 2.5rem;
++  font-family: var(--mono-font);
+   font-size: .875rem;
+-  font-weight: 500;
+-  letter-spacing: .025em;
+   color: var(--text);
+ }
+ .wiki-trail a { text-decoration: none; }
+@@ -63,16 +62,16 @@ body.wiki #title-block-header .subtitle {
+   border-top: 1px solid var(--rule);
+   color: var(--heading);
+   font-size: clamp(1.75rem, 2.8vw, 2.5rem);
+-  font-weight: 600;
++  font-weight: 700;
+   line-height: 1.1;
+-  letter-spacing: -.05em;
++  letter-spacing: -.02em;
+ }
+ .wiki-page h3 {
+   margin: 2.25rem 0 .75rem;
+   color: var(--heading);
+   font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+-  font-weight: 600;
+-  letter-spacing: -.03em;
++  font-weight: 700;
++  letter-spacing: -.01em;
+ }
+ .wiki-page h2 a, .wiki-page h3 a { text-decoration: none; }
+ .wiki-page h2 a:hover, .wiki-page h3 a:hover { text-decoration: underline; text-underline-offset: .2em; }
+@@ -87,8 +86,8 @@ body.wiki #title-block-header .subtitle {
+   border: 1px solid var(--rule);
+   border-radius: 2rem;
+   color: var(--source);
+-  font-size: .8em;
+-  font-weight: 500;
++  font-family: var(--mono-font);
++  font-size: .75em;
+   text-decoration: none;
+   white-space: normal;
+   -webkit-box-decoration-break: clone;
+@@ -117,7 +116,7 @@ body.wiki #title-block-header .subtitle {
+   padding: .7rem .9rem;
+   border-bottom: 1px solid rgb(236 219 255 / 55%);
+   color: var(--heading);
+-  font-weight: 600;
++  font-weight: 700;
+   text-align: left;
+   vertical-align: bottom;
+ }
