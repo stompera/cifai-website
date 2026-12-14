@@ -8,6 +8,7 @@ Quarto version of the CIFAI (Civic Financial Analysis with AI) website.
 - `styles.css`: site styles (Quarto runs in `minimal` mode, so no Bootstrap)
 - `_includes/`: fixed navigation header and extra `<head>` tags
 - `assets/`: PT Serif and PT Mono fonts (SIL OFL 1.1, see `assets/fonts/OFL.txt`) and cover image
+- `_design/`: design guide (`DESIGN.md`) and how the project repos follow it (`project-repos.md`); not published
 
 ## Preview locally
 
