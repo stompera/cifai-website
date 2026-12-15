@@ -190,6 +190,11 @@ h1 { font-weight: 400; }
 .method { border-top: 1px solid var(--rule); }
 .method-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(2rem, 6vw, 6rem); padding-block: clamp(4rem, 9vw, 8rem); }
 .method .reading { color: #d6d6d6; max-width: 39em; }
+/* A section without a heading: its text sits in the text column of the sections below */
+.method.no-rule { border-top: 0; }
+.method-grid.untitled { padding-top: 0; }
+.method-grid.untitled > .reading { grid-column: 2; }
+.nowrap { white-space: nowrap; }
 /* A quotation set between the lead and the sections */
 .introduction .quote { padding-block: 0; }
 .lead.after-quote { margin-top: clamp(2rem, 4vw, 3.5rem); }
@@ -247,6 +252,7 @@ h1 { font-weight: 400; }
   .project, .project + .project { padding: 3.5rem 0; border-left: 0; }
   .project + .project { border-top: 1px solid var(--rule); }
   .method-grid { gap: 1.4rem; }
+  .method-grid.untitled > .reading { grid-column: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
