@@ -10,7 +10,7 @@ description: "Assessing euro-area countries' access to bond markets in the SovMo
 ::: cover-grid
 # [SovMoS]{.initials} [**Sovereign Margin`<br>`{=html} of Safety**.]{.fullname}
 
-![](../assets/images/sculpture.svg){.sculpture width="1160" height="800" fig-alt="Möbius strip with AI neural network pattern"}
+![](../assets/images/mobius_SovMoS.png){.sculpture width="1200" height="1046" fig-alt="Möbius strip made of letters, with SOVMOS on its front bend"}
 :::
 
 ::: cover-foot
@@ -24,42 +24,43 @@ description: "Assessing euro-area countries' access to bond markets in the SovMo
 :::
 
 ::: wrap
-::: {#introduction .introduction aria-label="SovMoS introduction"}
-[The generation now entering adulthood will live longest with the euro area's public debts. SovMoS, short for Sovereign Margin of Safety, puts the measurement of those debts into that generation's hands.]{.lead}
-:::
-
-::: {#why-matters .section}
-::: {.wrap}
-## Why market access matters
-
-::: reading
-SovMoS is a public assessment of whether euro-area countries can cover their refinancing needs in government bond markets. Without market access, a country cannot borrow to repay debts as they fall due. It must raise taxes or cut spending, at once. Market access rests not only on a country's own finances but also on investors' risk appetite; sovereign credit risk is less sovereign than it sounds (Longstaff et al., 2011). When that appetite fades, access turns fragile, and can vanish with no new fact about the country itself.
-:::
+::: {#introduction .introduction .no-rule aria-label="SovMoS introduction"}
+[The generation now entering adulthood will live longest with the euro area's public debts. SovMoS, short for Sovereign Margin of Safety, puts judging how safe those debts are into that generation's hands.]{.lead}
 :::
 :::
 
-::: {#how-measured .section}
-::: {.wrap}
-## How the margin of safety is measured
+::: {#why-matters .method}
+::: {.wrap .method-grid}
+## Why market access matters.
 
 ::: reading
-SovMoS estimates how far each country sits from that fragile zone. That distance is its margin of safety, quoted in percentage points of GDP and in years of budgetary effort, and it states what the country's own effort can still change.
+SovMoS is a public assessment of whether euro-area countries can cover their refinancing needs in government bond markets. Its first edition covers the euro-crisis countries, 15 years on. Without market access, a country cannot borrow to repay debts as they fall due. It must immediately raise taxes or cut spending. Market access rests not only on a country's own finances but also on investors' risk appetite; sovereign credit risk is less sovereign than it sounds (Longstaff et al., 2011). When that appetite fades, access turns fragile, and can vanish with no new fact about the country itself.
+:::
+:::
 :::
 
+::: {#how-measured .method}
+::: {.wrap .method-grid}
+## How the margin of safety is measured.
+
 ::: reading
+SovMoS estimates how far each country sits from that fragile zone. That distance is its margin of safety, quoted in percentage points of GDP and in years of budgetary effort. The years show how much the country can still do on its own.
+
 The underlying method is the project's own (Scheuch and Stomper, 2026). It is published in full and made usable by anyone through the SovMoS dashboard. All data and material come from public sources and are documented in a public wiki, together with comments from the countries' embassies, invited before publication. Anyone can rerun the numbers.
 :::
 :::
 :::
 
-::: {#students-work .section}
-::: {.wrap}
-## The students' work
+::: {#students-work .method}
+::: {.wrap .method-grid}
+## The students' work.
 
 ::: reading
-For the students, the assessment is a first-hand reckoning with an arithmetic in which fiscal discipline and economic growth are intertwined. SovMoS assigns no grades and publishes no opinion about where a country is heading. What is published is the students' own work: they fix the numbers, and the dashboard shows the results. A team at HU Berlin provides academic support.
+For the students, the assessment is a first-hand reckoning with an arithmetic in which fiscal discipline and economic growth are intertwined. SovMoS assigns no ratings and publishes no opinion about where a country is heading. What is published is the students' own work: they set the inputs, and the dashboard shows the results. A team at HU Berlin provides academic support.
+
+[Open the dashboard](dashboard/index.html){.read-more} [Read the wiki](wiki/index.qmd){.read-more}
 :::
 :::
 :::
-:::
+
 :::

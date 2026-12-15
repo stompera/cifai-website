@@ -61,10 +61,12 @@ In FiLaby, teams of students assess how multinational groups finance their compa
 
 ::: {#with-ai .method}
 ::: {.wrap .method-grid}
-## [Workflows]{.about} With AI.
+## Workflows [with AI.]{.about .about-below}
 
 ::: reading
 Both projects use large language models (LLMs) to work through more text than any team of students could read, from company reports to IMF assessments. Developing suitable workflows is another task at the heart of CIFAI. The goal is to keep humans in charge. The LLMs deliver arguments, never verdicts, and draw them from a curated, properly licensed set of sources. Students weigh each argument, decide, and record their reasons. Every result traces back to a human decision -- and to students who **can** answer for it.
+
+[Learn more about our workflows](workflows.qmd){.read-more}
 :::
 :::
 :::
