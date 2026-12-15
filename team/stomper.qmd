@@ -1,0 +1,68 @@
+---
+title: "Alex Stomper — CIFAI"
+description: "Alex Stomper, Professor of Financial Economics at HU Berlin."
+---
+
+::: {#content .person-page}
+
+::: {.cover role="region" aria-label="Alex Stomper cover"}
+::: {.wrap .cover-inner}
+::: cover-grid
+# [**Alex Stomper**]{.fullname} [Professor of Financial Economics]{.about .about-below}
+
+![](../assets/images/mobius_CIFAI.png){.sculpture width="1200" height="1039" fig-alt="Möbius strip made of letters, with CIFAI on its front bend"}
+:::
+
+::: cover-foot
+::: cover-actions
+[Back to the team](../team.qmd){.back-link}
+[Back to home](../index.qmd){.back-link}
+:::
+:::
+:::
+:::
+
+::: wrap
+::: {#introduction .introduction .no-rule aria-label="Introduction"}
+[Alex Stomper is Professor of Financial Economics at HU Berlin and a founding faculty member of the European Corporate Governance Institute and the Vienna Graduate School of Finance.]{.lead}
+
+::: reading
+Alex received his Habilitation from the University of Vienna in 2007. From 2007 to 2011, he taught at MIT's Sloan School and at the Institute for Advanced Studies in Vienna. He has held research fellowships at Vanderbilt University's Financial Markets Research Center (2011) and, since 2024, at the Center on the Foundations of Law and Finance at Goethe University Frankfurt.
+:::
+:::
+:::
+
+::: {#teaching .method}
+::: {.wrap .method-grid}
+## Teaching.
+
+::: reading
+Alex supports the CIFAI initiative by offering the following courses:
+
+- **Financial Economics for Citizens**: an introduction to fixed-income valuation, with a focus on sovereign bonds. The course prepares students for the [SovMoS](../sovmos/index.qmd) project.
+- **Financial Economics for Governance**: an introduction to stock valuation as a foundation for corporate governance. The course prepares students for the [FiLaby](../filaby.qmd) project. Prerequisite: Financial Economics for Citizens.
+:::
+:::
+:::
+
+::: {#research .method}
+::: {.wrap .method-grid}
+## Research.
+
+::: reading
+Alex's research supports CIFAI based on his expertise in financial economics. For his current projects, see the pages of the [ISQD research group](https://www.isqd.de).
+:::
+:::
+:::
+
+::: {#contact .method}
+::: {.wrap .method-grid}
+## Contact.
+
+::: reading
+Please contact henrike.mueller(at)hu-berlin.de.
+:::
+:::
+:::
+
+:::
