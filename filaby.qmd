@@ -15,8 +15,10 @@ description: "Assessing intra-group loans and deposits in multinational groups, 
 
 ::: cover-foot
 ::: cover-actions
+<!-- Restore once filaby/method.qmd and filaby/findings.qmd are published:
 [See the method](filaby/method.qmd){.back-link}
 [Read the findings](filaby/findings.qmd){.back-link}
+-->
 [Back to home](index.qmd){.back-link}
 :::
 :::
@@ -68,7 +70,7 @@ FiLaby starts with a pilot that, for now, focuses on six listed companies in Ger
 
 The students discuss their work with the companies and invite them to comment. The comments are published together with the students' work, in a document for each company and a page for each country, all linked from the overview of the findings. A team at HU Berlin provides academic support.
 
-[See the method](filaby/method.qmd){.read-more} [Read the findings](filaby/findings.qmd){.read-more}
+<!-- Restore with the pages: [See the method](filaby/method.qmd){.read-more} [Read the findings](filaby/findings.qmd){.read-more} -->
 :::
 :::
 :::
