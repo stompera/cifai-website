@@ -198,7 +198,7 @@ h1 { font-weight: 400; }
 /* A quotation set between the lead and the sections */
 .introduction .quote { padding-block: 0; }
 .lead.after-quote { margin-top: clamp(2rem, 4vw, 3.5rem); }
-.quote-intro { display: block; max-width: 46em; margin-bottom: 1.5rem; color: var(--text); font-size: clamp(1.0625rem, 1.35vw, 1.25rem); line-height: 1.57; }
+.quote-intro { display: block; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); color: var(--heading); font-size: clamp(1.65rem, 2.65vw, 2.6rem); line-height: 1.2; letter-spacing: -.01em; }
 .quote-intro a { text-decoration-color: #9c9c9c; text-underline-offset: .15em; }
 .quote blockquote { margin: 0; max-width: 32em; color: var(--heading); font-size: clamp(1.65rem, 2.65vw, 2.6rem); font-style: italic; line-height: 1.25; }
 .quote blockquote p::before { content: "\201C"; }
