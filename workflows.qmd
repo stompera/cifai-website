@@ -22,12 +22,14 @@ description: "How CIFAI embeds large language models in workflows of financial a
 ::: wrap
 ::: {#introduction .introduction .no-rule aria-label="Workflows introduction"}
 ::: quote
+[Writing about microscopes, philosopher of science [Ian Hacking](https://www.google.com/search?kgmid=%2Fm%2F01vrsw&q=do+not+just+peer%3B+interfere+ian+hacking) coined the maxim:]{.quote-intro}
+
 > Don't just peer: interfere.
 
 [Ian Hacking (1983)]{.quote-by}
 :::
 
-[Hacking was writing about microscopes: how do we know that what we see through one is really there, and not a quirk of the instrument? CIFAI asks a similar question about large language models (LLMs), embedding them in workflows of financial analysis. It combines LLMs with "interference" grounded in suitable theoretical models.]{.lead .after-quote}
+[His question: how do we know that what we see through a microscope is really there, and not a quirk of the instrument? His answer: by interfering, that is, by acting on what is under the microscope and checking whether the image changes as it should. CIFAI adopts a similar workflow in using generative AI for financial analyses.]{.lead .after-quote}
 :::
 :::
 
@@ -38,7 +40,7 @@ description: "How CIFAI embeds large language models in workflows of financial a
 ::: reading
 Scientists come to trust a microscope by working with it and by viewing the same object through microscopes built on different physical principles. If these agree, a quirk of the instrument would be an unlikely coincidence.
 
-CIFAI wants to emulate these workflows, using countries or companies as objects of study. Its "microscopes" are LLMs, but also models developed specifically for CIFAI so that they are unknown to LLMs.
+CIFAI wants to emulate these workflows, using countries or companies as objects of study. Its "microscopes" are large language models (LLMs), but also economic models developed specifically for CIFAI.
 :::
 :::
 :::
@@ -48,9 +50,9 @@ CIFAI wants to emulate these workflows, using countries or companies as objects 
 ## How theory matters.
 
 ::: reading
-CIFAI conducts analyses based on its own theoretical foundations. Models are used to structure workflows so that the analyses stay manageable for humans, with results that can be tested and combined to answer overarching questions.
+CIFAI conducts analyses based on its own theoretical foundations. Economic models structure its workflows so that the analyses stay manageable for humans, with results that can be tested and combined to answer overarching questions.
 
-For example, consider the SovMoS project on sovereign margins of safety. If an LLM were asked to analyze these margins, it would replace the model behind SovMoS. If it is instead asked for an input to the model, its answer can be more easily checked against sources. Further tests come from accounting identities, budget constraints and the arithmetic of interest and debt.
+LLMs help calibrate these models, but they do not replace them. An LLM asked for the result of an analysis gives an answer that is hard to check. An LLM asked for an input to a model gives an answer that can be checked against sources. Further tests come from accounting identities, budget constraints and the arithmetic of interest and debt.
 :::
 :::
 :::
@@ -60,7 +62,7 @@ For example, consider the SovMoS project on sovereign margins of safety. If an L
 ## The students' work.
 
 ::: reading
-CIFAI's student teams apply models they are taught to understand in a space from which LLMs are locked out, before they turn to projects regarding countries or companies.
+Before they turn to projects on countries or companies, CIFAI's student teams learn the theory behind the models on their own, without LLMs.
 
 The projects are opportunities for students to "interfere": they vary prompts for LLMs and inputs of economic models to analyze whether outputs change as they should. They also present their results to representatives of the countries and companies, asking them for comments. A team at HU Berlin provides academic support.
 
