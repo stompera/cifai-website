@@ -24,7 +24,7 @@ description: "Alex Stomper, Professor of Financial Economics at HU Berlin."
 
 ::: wrap
 ::: {#introduction .introduction .no-rule aria-label="Introduction"}
-[Alex Stomper is Professor of Financial Economics at HU Berlin and a founding faculty member of the European Corporate Governance Institute and the Vienna Graduate School of Finance.]{.lead}
+[Alex Stomper is Professor of Financial Economics at HU Berlin, a founding member of the European Corporate Governance Institute and a co-founder of the Vienna Graduate School of Finance.]{.lead}
 :::
 :::
 
