@@ -25,6 +25,14 @@ description: "The faculty at HU Berlin who run CIFAI and its projects, SovMoS an
 :::
 :::
 
+::: {#tradition .method .no-rule}
+::: {.wrap .method-grid .untitled}
+::: reading
+Founded in 1810, HU Berlin was the prototype of the modern research university, where students learn by taking part in research. CIFAI carries this idea into a new setting: its students' assessments are original work, published and open to comment from the countries and companies assessed.
+:::
+:::
+:::
+
 <!-- Add "Domain experts." and "Student experts." sections, in the same pattern, once they have members. -->
 
 ::: {#faculty .method}
@@ -34,7 +42,7 @@ description: "The faculty at HU Berlin who run CIFAI and its projects, SovMoS an
 ::: {.reading .people}
 ::: person
 ### [Alex Stomper](team/stomper.qmd)
-[CIFAI]{.role}
+[Workflows]{.role}
 :::
 
 ::: person
