@@ -1,6 +1,6 @@
 ---
-title: "FiLaby — Financial Labyrinth"
-description: "Assessing how multinational groups finance their companies in the FiLaby project."
+title: "FiLaby — Financial transactions in multinational groups"
+description: "Assessing intra-group loans and deposits in multinational groups, a matter of corporate and tax governance, in the FiLaby project."
 ---
 
 ::: {#content}
@@ -8,52 +8,69 @@ description: "Assessing how multinational groups finance their companies in the 
 ::: {.cover role="region" aria-label="FiLaby cover"}
 ::: {.wrap .cover-inner}
 ::: cover-grid
-# [FiLaby]{.initials} [**Financial`<br>`{=html} Labyrinth**.]{.fullname}
+# [FiLaby]{.initials} [**Financial transactions`<br>`{=html} in multinational groups**.]{.fullname}
 
-![](assets/images/sculpture.svg){.sculpture width="1160" height="800" fig-alt="Möbius strip with AI neural network pattern"}
+![](assets/images/mobius_FILABY.png){.sculpture width="1200" height="1043" fig-alt="Möbius strip made of letters, with FILABY on its front bend"}
 :::
 
 ::: cover-foot
+::: cover-actions
+[See the method](filaby/method.qmd){.back-link}
+[Read the findings](filaby/findings.qmd){.back-link}
 [Back to home](index.qmd){.back-link}
+:::
 :::
 :::
 :::
 
 ::: wrap
-::: {#introduction .introduction aria-label="FiLaby introduction"}
-[FiLaby assesses how multinational groups finance their companies.]{.lead}
+::: {#introduction .introduction .no-rule aria-label="FiLaby introduction"}
+::: quote
+> The state, thanks to its tax claim on cash flows, is de facto the largest minority shareholder in almost all corporations.
 
-::: reading
-In FiLaby, teams of students assess how multinational groups finance their companies. Does the "Fi" stand for financial or fiscal? Both: a loan or deposit between companies controlled by the same parent is a financial matter for their shareholders and, across borders, a fiscal one, since the interest is tax-deductible in one country and taxable in another.
+[Mihir A. Desai (Harvard University), Alexander Dyck (University of Toronto) and Luigi Zingales (The University of Chicago)]{.quote-by}
 :::
 
-::: reading
-"Laby" is for labyrinth, and ours forks right at the "Fi". We take both paths. The first edition focuses on listed companies that belong to multinational groups: the best-lit entrances to the groups, since these companies publish their own accounts.
+[FiLaby takes this idea to data about listed firms in multinational groups. How transparent are these firms' intra-group loans and deposits for their outside shareholders?]{.lead .after-quote}
 :::
 :::
 
-::: {#methodology .method}
+::: {#why-matters .method}
 ::: {.wrap .method-grid}
-## [Methodology]{.about} With AI.
+## Why group finance matters.
 
 ::: reading
-FiLaby uses large language models (LLMs) to work through more text than any team of students could read, from company reports to IMF assessments. Developing suitable workflows is another task at the heart of CIFAI. The goal is to keep humans in charge.
+A loan or deposit between companies controlled by the same parent is a question of corporate governance. Where the borrower is listed, the parent sets the terms on both sides of the transaction, while outside shareholders share in its costs and benefits without a say in them.
+
+Across borders, it is also a question of tax governance. The interest is deductible in one country and taxable in another, so the loan moves taxable profit between states, each of which, in the words above, is a shareholder in the companies involved. Does the "Fi" in FiLaby stand for financial or fiscal? Both.
 :::
+:::
+:::
+
+::: {#how-measured .method}
+::: {.wrap .method-grid}
+## Methodology, the BESTest.
 
 ::: reading
-The LLMs deliver arguments, never verdicts, and draw them from a curated, properly licensed set of sources. Students weigh each argument, decide, and record their reasons. Every result traces back to a human decision -- and to students who can answer for it.
+When a listed company pays interest to a lender in its group, the tax saving at home goes to all its shareholders, so only the parent's share of it reaches the parent. The tax on the interest abroad falls on the parent alone. The loan pays off for the parent only if it owns more than a break-even stake, at which its share of the tax saving just equals the tax on the interest.
+
+FiLaby uses this idea for testing whether intra-group loans pay off for groups' parent companies: break-even stake tests (BESTests). Moreover, the project assesses the transparency of intra-group loans and deposits.
 :::
 :::
 :::
 
-::: {#results .results}
-::: {.wrap}
-## Results
+::: {#students-work .method}
+::: {.wrap .method-grid}
+## The students' work.
 
 ::: reading
-Detailed findings and reports from the FiLaby project will be published here as they become available.
+FiLaby starts with a pilot that, for now, focuses on six listed companies in Germany and Poland, each part of a multinational group subject to the EU's new country-by-country reporting. Students work through these companies' public filings to find their intra-group loans and deposits. What they find shows how transparent the transactions are, and it yields the data for the BESTests.
+
+The students discuss their work with the companies and invite them to comment. The comments are published together with the students' work, in a document for each company and a page for each country, all linked from the overview of the findings. A team at HU Berlin provides academic support.
+
+[See the method](filaby/method.qmd){.read-more} [Read the findings](filaby/findings.qmd){.read-more}
 :::
 :::
 :::
-:::
+
 :::

@@ -169,8 +169,11 @@ h1 { font-weight: 400; }
   gap: clamp(1.25rem, 2.4vw, 2rem); padding-block: clamp(4rem, 9vw, 8rem);
   border-bottom: 1px solid var(--rule);
 }
+/* A lead followed by .method sections, which draw their own rule */
+.introduction.no-rule { border-bottom: 0; }
 .lead { display: block; font-size: clamp(1.65rem, 2.65vw, 2.6rem); font-weight: 400; line-height: 1.2; letter-spacing: -.01em; color: var(--heading); }
 .reading { color: var(--text); font-size: clamp(1.0625rem, 1.35vw, 1.25rem); line-height: 1.57; }
+.reading p + p { margin-top: 1em; }
 .reading a { text-decoration-color: #9c9c9c; text-underline-offset: .15em; }
 .reading a:hover { color: var(--heading); text-decoration-color: var(--heading); }
 .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block: clamp(3.5rem, 6vw, 6rem); }
@@ -182,6 +185,13 @@ h1 { font-weight: 400; }
 .method { border-top: 1px solid var(--rule); }
 .method-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(2rem, 6vw, 6rem); padding-block: clamp(4rem, 9vw, 8rem); }
 .method .reading { color: #d6d6d6; max-width: 39em; }
+/* A quotation set between the lead and the sections */
+.introduction .quote { padding-block: 0; }
+.lead.after-quote { margin-top: clamp(2rem, 4vw, 3.5rem); }
+.quote blockquote { margin: 0; max-width: 32em; color: var(--heading); font-size: clamp(1.65rem, 2.65vw, 2.6rem); font-style: italic; line-height: 1.25; }
+.quote blockquote p::before { content: "\201C"; }
+.quote blockquote p::after { content: "\201D"; }
+.quote-by { display: block; margin-top: 1.75rem; max-width: 46em; color: var(--text); font-family: var(--mono-font); font-size: .875rem; line-height: 1.6; }
 
 /* Pandoc wraps the cover image and scroll link in paragraphs. */
 .cover-grid > p, .cover-foot > p, .cover-actions > p { margin: 0; }
@@ -201,6 +211,10 @@ h1 { font-weight: 400; }
 .read-more:hover { color: #08050d; background: white; border-color: white; }
 
 /* Subpage covers */
+/* A label set under its heading instead of above it */
+.about.about-below { margin: .85rem 0 0; }
+/* "Workflows" is longer than the project acronyms */
+.workflows-page .initials { font-size: clamp(3.9rem, 9vw, 8.5rem); }
 #sovmos .initials, #filaby .initials { font-size: clamp(5.5rem, 12.2vw, 11rem); }
 #team .fullname { font-size: clamp(4rem, 8vw, 8rem); }
 
@@ -209,6 +223,7 @@ h1 { font-weight: 400; }
   .cover-inner { padding-top: 5rem; padding-bottom: 1rem; }
   .cover-grid { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 2.5rem 1.25rem; }
   .initials { font-size: clamp(6.6rem, 22.5vw, 10.4rem); }
+  .workflows-page .initials { font-size: clamp(3.5rem, 16vw, 7rem); }
   .fullname { font-size: clamp(2.25rem, 7.6vw, 3.65rem); }
   .sculpture { width: min(85%, 24rem); max-height: 37svh; margin-left: auto; }
   .projects, .method-grid { grid-template-columns: 1fr; }
