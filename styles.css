@@ -174,6 +174,11 @@ h1 { font-weight: 400; }
 .lead { display: block; font-size: clamp(1.65rem, 2.65vw, 2.6rem); font-weight: 400; line-height: 1.2; letter-spacing: -.01em; color: var(--heading); }
 .reading { color: var(--text); font-size: clamp(1.0625rem, 1.35vw, 1.25rem); line-height: 1.57; }
 .reading p + p { margin-top: 1em; }
+.introduction .reading { max-width: 46em; }
+/* Lists in body text, e.g. the courses on a person's page */
+.reading ul { margin: 0; padding-left: 1.2em; }
+.reading li + li { margin-top: .6em; }
+.reading p + ul, .reading ul + p { margin-top: 1em; }
 .reading a { text-decoration-color: #9c9c9c; text-underline-offset: .15em; }
 .reading a:hover { color: var(--heading); text-decoration-color: var(--heading); }
 .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block: clamp(3.5rem, 6vw, 6rem); }
@@ -216,7 +221,17 @@ h1 { font-weight: 400; }
 /* "Workflows" is longer than the project acronyms */
 .workflows-page .initials { font-size: clamp(3.9rem, 9vw, 8.5rem); }
 #sovmos .initials, #filaby .initials { font-size: clamp(5.5rem, 12.2vw, 11rem); }
-#team .fullname { font-size: clamp(4rem, 8vw, 8rem); }
+/* Team list: one row per person, name left, project right */
+.people { display: grid; }
+.person { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .35rem 1.5rem; padding-block: 1.35rem; border-bottom: 1px solid var(--rule); }
+.person:first-child { padding-top: 0; }
+.person h3 { margin: 0; color: var(--heading); font-size: clamp(1.65rem, 2.65vw, 2.6rem); font-weight: 700; line-height: 1.1; letter-spacing: -.015em; }
+.person h3 a { text-decoration: underline; text-decoration-color: var(--rule); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.person h3 a:hover { text-decoration-color: var(--heading); }
+.person h3 a::after { content: "\2192"; display: inline-block; margin-left: .35em; font-weight: 400; }
+.role { font-family: var(--mono-font); font-size: .875rem; color: var(--text); }
+/* A person's page: name in the cover, label under it */
+.person-page .fullname { margin-top: 0; font-size: clamp(3.4rem, 7vw, 6.5rem); line-height: 1; }
 
 @media (max-width: 46rem) {
   nav { min-height: 3.625rem; }
@@ -224,6 +239,7 @@ h1 { font-weight: 400; }
   .cover-grid { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 2.5rem 1.25rem; }
   .initials { font-size: clamp(6.6rem, 22.5vw, 10.4rem); }
   .workflows-page .initials { font-size: clamp(3.5rem, 16vw, 7rem); }
+  .person-page .fullname { font-size: clamp(2.8rem, 13vw, 4.5rem); }
   .fullname { font-size: clamp(2.25rem, 7.6vw, 3.65rem); }
   .sculpture { width: min(85%, 24rem); max-height: 37svh; margin-left: auto; }
   .projects, .method-grid { grid-template-columns: 1fr; }

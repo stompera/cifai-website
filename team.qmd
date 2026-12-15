@@ -1,16 +1,16 @@
 ---
 title: "Team — CIFAI"
-description: "Meet the CIFAI team at Humboldt-Universität zu Berlin."
+description: "The faculty at HU Berlin who run CIFAI and its projects, SovMoS and FiLaby."
 ---
 
-::: {#content}
+::: {#content .team-page}
 
 ::: {.cover role="region" aria-label="Team cover"}
 ::: {.wrap .cover-inner}
 ::: cover-grid
-# [**Team**]{.fullname}
+# [Team]{.initials} [**at HU Berlin**.]{.fullname}
 
-![](assets/images/sculpture.svg){.sculpture width="1160" height="800" fig-alt="Möbius strip with AI neural network pattern"}
+![](assets/images/mobius_CIFAI.png){.sculpture width="1200" height="1039" fig-alt="Möbius strip made of letters, with CIFAI on its front bend"}
 :::
 
 ::: cover-foot
@@ -20,32 +20,34 @@ description: "Meet the CIFAI team at Humboldt-Universität zu Berlin."
 :::
 
 ::: wrap
-::: {#introduction .introduction aria-label="Team introduction"}
-[The CIFAI team brings together students and faculty at Humboldt-Universität zu Berlin.]{.lead}
-
-::: reading
-CIFAI is a collaborative initiative involving students and faculty members who work together on projects that assess financial questions of public interest.
+::: {#introduction .introduction .no-rule aria-label="Team introduction"}
+[CIFAI's projects are run by faculty at HU Berlin. The assessments themselves are the work of students.]{.lead}
 :::
 :::
 
-::: {#members .members}
-::: {.wrap}
-## Team Members
+<!-- Add "Domain experts." and "Student experts." sections, in the same pattern, once they have members. -->
 
-::: reading
-Team member profiles and biographies will be listed here.
+::: {#faculty .method}
+::: {.wrap .method-grid}
+## HU faculty.
+
+::: {.reading .people}
+::: person
+### [Alex Stomper](team/stomper.qmd)
+[CIFAI]{.role}
+:::
+
+::: person
+### Paul Dimke
+[FiLaby]{.role}
+:::
+
+::: person
+### Christoph Scheuch
+[SovMoS]{.role}
+:::
 :::
 :::
 :::
 
-::: {#collaborators .collaborators}
-::: {.wrap}
-## Collaborators
-
-::: reading
-External collaborators and partners will be listed here.
-:::
-:::
-:::
-:::
 :::
