@@ -32,7 +32,7 @@ The types of source documents in the wiki: their use in SovMoS, license and attr
 
 The institutions that appear in the source documents: their role in SovMoS and what the sources say about them by country.
 
-[[Council of the EU](institutions/council-of-the-eu.qmd) · [Eurogroup](institutions/eurogroup.qmd) · [European Central Bank](institutions/european-central-bank.qmd) · [European Commission](institutions/european-commission.qmd) · [European Fiscal Board](institutions/european-fiscal-board.qmd) · [European Investment Bank](institutions/european-investment-bank.qmd) · [European Stability Mechanism](institutions/european-stability-mechanism.qmd) · [Eurostat](institutions/eurostat.qmd) · [International Monetary Fund](institutions/international-monetary-fund.qmd) · [OECD](institutions/oecd.qmd) · [World Bank](institutions/world-bank.qmd)]{.wiki-links}
+[[Council of the EU](institutions/council-of-the-eu.qmd) · [Eurogroup](institutions/eurogroup.qmd) · [European Central Bank](institutions/european-central-bank.qmd) · [European Commission](institutions/european-commission.qmd) · [European Financial Stabilisation Mechanism](institutions/european-financial-stabilisation-mechanism.qmd) · [European Financial Stability Facility](institutions/european-financial-stability-facility.qmd) · [European Fiscal Board](institutions/european-fiscal-board.qmd) · [European Investment Bank](institutions/european-investment-bank.qmd) · [European Stability Mechanism](institutions/european-stability-mechanism.qmd) · [Eurostat](institutions/eurostat.qmd) · [International Monetary Fund](institutions/international-monetary-fund.qmd) · [OECD](institutions/oecd.qmd) · [World Bank](institutions/world-bank.qmd)]{.wiki-links}
 
 :::
 :::

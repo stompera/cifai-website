@@ -1,7 +1,7 @@
 ---
 title: "World Bank"
-summary: "The World Bank publishes the quarterly public sector debt statistics jointly with the International Monetary Fund. These statistics serve as a last-resort source for the parameter Debt due within one year when data from …"
-date-modified: 2026-12-12
+summary: "The World Bank publishes the quarterly public sector debt statistics jointly with the International Monetary Fund. These statistics serve as a last-resort source for Debt due within one year when primary data from the …"
+date-modified: 2026-12-16
 ---
 
 ::: {#content .wiki-page}
@@ -11,35 +11,34 @@ date-modified: 2026-12-12
 
 ## Role in SovMoS
 
-The [World Bank](../institutions/world-bank.qmd) publishes the quarterly public sector debt statistics jointly with the [International Monetary Fund](../institutions/international-monetary-fund.qmd). These statistics serve as a last-resort source for the parameter [Debt due within one year](../parameters/debt-due-within-one-year.qmd) when data from the [European Central Bank](../institutions/european-central-bank.qmd) or [Eurostat](../institutions/eurostat.qmd) is unavailable.
+The World Bank publishes the quarterly public sector debt statistics jointly with the International Monetary Fund. These statistics serve as a last-resort source for [Debt due within one year](../parameters/debt-due-within-one-year.qmd) when primary data from the European Central Bank or Eurostat are unavailable.
 
 ## Evidence by Country
 
-### [Austria](../countries/austria.qmd)
+### [Cyprus](../countries/cyprus.qmd)
 
-- The [World Bank](../institutions/world-bank.qmd) provides quarterly public sector debt statistics to fill gaps in the data for [Debt due within one year](../parameters/debt-due-within-one-year.qmd). [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- The World Bank provides quarterly public sector debt statistics to fill gaps in debt due within one year data. [SovMoS Defaults Cyprus, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
 
 ### [Greece](../countries/greece.qmd)
 
-- The [World Bank](../institutions/world-bank.qmd) is cited for the B-Ready report on business environment and regulatory efficiency. [Country Report Greece, June 2026, p. 5, p. 13](https://economy-finance.ec.europa.eu/document/download/4ab92883-36dd-43a9-a2aa-8791c0302d4e_en?filename=EL_SWD_2026_208_1_EN_autre_document_travail_service_part1_v3.pdf#page=5 "2026 Country Report – Greece (SWD, European Semester Spring Package)"){.source}
+- The European Commission cites the World Bank’s 2025 B-Ready report, noting that Greece ranks low in the operational efficiency of public services for businesses. [Country Report Greece, June 2026, p. 5, 13](https://economy-finance.ec.europa.eu/document/download/4ab92883-36dd-43a9-a2aa-8791c0302d4e_en?filename=EL_SWD_2026_208_1_EN_autre_document_travail_service_part1_v3.pdf#page=5 "2026 Country Report – Greece (SWD, European Semester Spring Package)"){.source}
+- The World Bank provides quarterly public sector debt statistics to fill gaps in debt due within one year data. [SovMoS Defaults Greece, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
 
 ### [Italy](../countries/italy.qmd)
 
-- The [World Bank](../institutions/world-bank.qmd) is cited for a study on subnational business readiness. [Country Report Italy, June 2026, p. 82](https://economy-finance.ec.europa.eu/document/download/508668f7-40b0-4a50-a473-339df4f93dbd_en?filename=IT_SWD_2026_212_1_EN_autre_document_travail_service_part1_v5.pdf#page=82 "2026 Country Report – Italy (SWD, European Semester Spring Package)"){.source}
+- The World Bank provides quarterly public sector debt statistics to fill gaps in debt due within one year data. [SovMoS Defaults Italy, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
 
 ### [Portugal](../countries/portugal.qmd)
 
-- The [World Bank](../institutions/world-bank.qmd) is referenced for the Worldwide Governance Indicators regarding corruption control. [OECD Economic Survey Portugal, January 2026, p. 52](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-economic-surveys-portugal-2026_0ea012e6/025b3445-en.pdf#page=52 "OECD Economic Surveys: Portugal 2026"){.source}
+- The World Bank provides quarterly public sector debt statistics to fill gaps in debt due within one year data. [SovMoS Defaults Portugal, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
 
 ### [Spain](../countries/spain.qmd)
 
-- The [World Bank](../institutions/world-bank.qmd) provides quarterly public sector debt statistics to fill gaps in the data for [Debt due within one year](../parameters/debt-due-within-one-year.qmd). [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- The World Bank provides quarterly public sector debt statistics to fill gaps in debt due within one year data. [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
 
 ## Sources and Licenses
 
 Contains material from documents of the European Commission, © European Union, reused under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. The material has been summarized and rearranged with the help of a language model; every statement links to the source document and page.
-
-Contains material adapted from OECD Economic Surveys, © OECD, licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. This is an adaptation of an original work by the OECD. The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the OECD or of its Member countries.
 
 The SovMoS defaults are computed from the data of Scheuch and Stomper (2026); see the paper for their construction and sources.
 

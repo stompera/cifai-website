@@ -1,7 +1,7 @@
 ---
 title: "OECD"
-summary: "The OECD provides Economic Survey reports that serve as an alternative source for assessing growth prospects, competitiveness, and fiscal policy. These surveys inform the estimation of parameters such as Mean log real …"
-date-modified: 2026-12-12
+summary: "The OECD provides Economic Survey reports that serve as an alternative source for assessing growth prospects, competitiveness, and fiscal policy. These surveys inform the evaluation of Mean log real growth, Domestic …"
+date-modified: 2026-12-16
 ---
 
 ::: {#content .wiki-page}
@@ -11,33 +11,37 @@ date-modified: 2026-12-12
 
 ## Role in SovMoS
 
-The [OECD](../institutions/oecd.qmd) provides [Economic Survey](../document-types/economic-survey.qmd) reports that serve as an alternative source for assessing growth prospects, competitiveness, and fiscal policy. These surveys inform the estimation of parameters such as [Mean log real growth](../parameters/mean-log-real-growth.qmd), [Volatility of log nominal growth](../parameters/volatility-of-log-nominal-growth.qmd), and [General-government deficit](../parameters/general-government-deficit.qmd). The institution also supplies data on structural indicators like tax wedges, research and development, and innovation, which help contextualize long-term growth potential and fiscal sustainability.
+The [OECD](../institutions/oecd.qmd) provides [Economic Survey](../document-types/economic-survey.qmd) reports that serve as an alternative source for assessing growth prospects, competitiveness, and fiscal policy. These surveys inform the evaluation of [Mean log real growth](../parameters/mean-log-real-growth.qmd), [Domestic inflation](../parameters/domestic-inflation.qmd), and [General-government deficit](../parameters/general-government-deficit.qmd) parameters, as well as the assessment of [Backstop field 4 - sound policies](../parameters/backstop-field-4-sound-policies.qmd) regarding structural reforms and fiscal sustainability.
 
 ## Evidence by Country
 
+### [Cyprus](../countries/cyprus.qmd)
+
+- The [OECD](../institutions/oecd.qmd) is cited for data on tax wedges and product market regulation indicators. [Country Report Cyprus, June 2026, p. 35, p. 46](https://economy-finance.ec.europa.eu/document/download/2257b7fc-a2f2-4c46-ba00-25b08406c957_en?filename=SWD_2026_213_1_EN.pdf#page=35 "2026 Country Report – Cyprus (SWD, European Semester Spring Package)"){.source}
+
 ### [Greece](../countries/greece.qmd)
 
-- The [OECD](../institutions/oecd.qmd) is cited for economic surveys and data on tax wedges, research and development, and innovation indicators. [Country Report Greece, June 2026, p. 45, p. 48, p. 57](https://economy-finance.ec.europa.eu/document/download/4ab92883-36dd-43a9-a2aa-8791c0302d4e_en?filename=EL_SWD_2026_208_1_EN_autre_document_travail_service_part1_v3.pdf#page=45 "2026 Country Report – Greece (SWD, European Semester Spring Package)"){.source}
-- The Programme for International Student Assessment (PISA) 2022 results from the [OECD](../institutions/oecd.qmd) show a high share of Greek 15-year-old students do not achieve a minimum level of proficiency in basic skills. [Country-Specific Recommendations Greece, June 2026, p. 12](https://reforms-investments.ec.europa.eu/document/download/02adf981-3c59-4a26-8c82-b66e21d52087_en?filename=EL-COM_2026_208_1_EN_ACT_part1_v4.pdf#page=12 "Recommendation for a Council Recommendation on the economic, social, employment, structural and budgetary policies of Greece (2026)"){.source}
+- The [OECD](../institutions/oecd.qmd) is cited for the 2024 [Economic Survey](../document-types/economic-survey.qmd) for [Greece](../countries/greece.qmd) and data on tax expenditures and financial literacy. [Country Report Greece, June 2026, p. 41, p. 43, p. 64](https://economy-finance.ec.europa.eu/document/download/4ab92883-36dd-43a9-a2aa-8791c0302d4e_en?filename=EL_SWD_2026_208_1_EN_autre_document_travail_service_part1_v3.pdf#page=41 "2026 Country Report – Greece (SWD, European Semester Spring Package)"){.source}
+- The Programme for International Student Assessment (PISA) 2022 results show that a high share of Greek 15-year-old students do not achieve a minimum level of proficiency in basic skills. [Country-Specific Recommendations Greece, June 2026, p. 12](https://reforms-investments.ec.europa.eu/document/download/02adf981-3c59-4a26-8c82-b66e21d52087_en?filename=EL-COM_2026_208_1_EN_ACT_part1_v4.pdf#page=12 "Recommendation for a Council Recommendation on the economic, social, employment, structural and budgetary policies of Greece (2026)"){.source}
 
 ### [Ireland](../countries/ireland.qmd)
 
-- The [OECD](../institutions/oecd.qmd) is cited for various indicators and assessments, including the tax wedge, better regulation practices, and economic surveys. [Country Report Ireland, June 2026, p. 37](https://economy-finance.ec.europa.eu/document/download/2e6416cf-583a-4518-9a54-61bcaf3a4a09_en?filename=IE_SWD_2026_207_1_EN_autre_document_travail_service_part1_v4.pdf#page=37 "2026 Country Report – Ireland (SWD, European Semester Spring Package)"){.source}
+- The [OECD](../institutions/oecd.qmd) is cited for various indicators, including tax wedge calculations, better regulation practices, and economic surveys. [Country Report Ireland, June 2026, p. 37, p. 59, p. 32](https://economy-finance.ec.europa.eu/document/download/2e6416cf-583a-4518-9a54-61bcaf3a4a09_en?filename=IE_SWD_2026_207_1_EN_autre_document_travail_service_part1_v4.pdf#page=37 "2026 Country Report – Ireland (SWD, European Semester Spring Package)"){.source}
 
 ### [Italy](../countries/italy.qmd)
 
-- The report references [OECD](../institutions/oecd.qmd) data and reports, including the OECD Economic Survey for Italy and the OECD MultiProd database. [Country Report Italy, June 2026, p. 12, p. 63](https://economy-finance.ec.europa.eu/document/download/508668f7-40b0-4a50-a473-339df4f93dbd_en?filename=IT_SWD_2026_212_1_EN_autre_document_travail_service_part1_v5.pdf#page=12 "2026 Country Report – Italy (SWD, European Semester Spring Package)"){.source}
-- The report cites OECD data on regulatory policy and labour market outlook. [Country Report Italy, June 2026, p. 81](https://economy-finance.ec.europa.eu/document/download/508668f7-40b0-4a50-a473-339df4f93dbd_en?filename=IT_SWD_2026_212_1_EN_autre_document_travail_service_part1_v5.pdf#page=81 "2026 Country Report – Italy (SWD, European Semester Spring Package)"){.source}
+- The [OECD](../institutions/oecd.qmd) is referenced for data on tax wedges, research and development spending, and entrepreneurial ecosystems. [Country Report Italy, June 2026, p. 13, p. 53, p. 61](https://economy-finance.ec.europa.eu/document/download/508668f7-40b0-4a50-a473-339df4f93dbd_en?filename=IT_SWD_2026_212_1_EN_autre_document_travail_service_part1_v5.pdf#page=13 "2026 Country Report – Italy (SWD, European Semester Spring Package)"){.source}
+- The [OECD](../institutions/oecd.qmd) is referenced for data on international migration outlook and inheritance taxation. [Country Report Italy, June 2026, p. 114, p. 119](https://economy-finance.ec.europa.eu/document/download/508668f7-40b0-4a50-a473-339df4f93dbd_en?filename=IT_SWD_2026_212_1_EN_autre_document_travail_service_part1_v5.pdf#page=114 "2026 Country Report – Italy (SWD, European Semester Spring Package)"){.source}
 
 ### [Spain](../countries/spain.qmd)
 
-- The [OECD](../institutions/oecd.qmd) is cited for data on skills shortages, with around two-thirds of Spanish small and medium-sized enterprises reporting difficulties hiring labour force with appropriate skills. [Country Report Spain, June 2026, p. 4](https://economy-finance.ec.europa.eu/document/download/0e4a9572-32a0-47dc-9a50-b27afa86fb1a_en?filename=ES_SWD_2026_209_1_EN_autre_document_travail_service_part1_v4.pdf#page=4 "2026 Country Report – Spain (SWD, European Semester Spring Package)"){.source}
-- The [OECD](../institutions/oecd.qmd) is cited for the 2025 Economic Survey. [Country Report Spain, June 2026, p. 4](https://economy-finance.ec.europa.eu/document/download/0e4a9572-32a0-47dc-9a50-b27afa86fb1a_en?filename=ES_SWD_2026_209_1_EN_autre_document_travail_service_part1_v4.pdf#page=4 "2026 Country Report – Spain (SWD, European Semester Spring Package)"){.source}
-- The [OECD](../institutions/oecd.qmd) reports that a large share of Spanish firms, notably small and medium-sized enterprises, report lack of available financing as a considerable long-term barrier to investment. [Country-Specific Recommendations Spain, June 2026, p. 8](https://reforms-investments.ec.europa.eu/document/download/180b587b-489b-4339-97bb-1f6ce8ad4df2_en?filename=ES-COM_2026_209_1_EN_ACT_part1_v4.pdf#page=8 "Recommendation for a Council Recommendation on the economic, social, employment, structural and budgetary policies of Spain (2026)"){.source}
+- The report references OECD data on skills shortages, noting that around two-thirds of Spanish SMEs report difficulties hiring labour force with the appropriate skills. [Country Report Spain, June 2026, p. 4](https://economy-finance.ec.europa.eu/document/download/0e4a9572-32a0-47dc-9a50-b27afa86fb1a_en?filename=ES_SWD_2026_209_1_EN_autre_document_travail_service_part1_v4.pdf#page=4 "2026 Country Report – Spain (SWD, European Semester Spring Package)"){.source}
+- The report cites the OECD’s Economic Survey of Spain. [Country Report Spain, June 2026, p. 47](https://economy-finance.ec.europa.eu/document/download/0e4a9572-32a0-47dc-9a50-b27afa86fb1a_en?filename=ES_SWD_2026_209_1_EN_autre_document_travail_service_part1_v4.pdf#page=47 "2026 Country Report – Spain (SWD, European Semester Spring Package)"){.source}
+- The [OECD](../institutions/oecd.qmd) is cited for reporting that the lack of available financing is a considerable long-term barrier to investment for a large share of Spanish firms, notably SMEs, in 2023. [Country-Specific Recommendations Spain, June 2026, p. 8](https://reforms-investments.ec.europa.eu/document/download/180b587b-489b-4339-97bb-1f6ce8ad4df2_en?filename=ES-COM_2026_209_1_EN_ACT_part1_v4.pdf#page=8 "Recommendation for a Council Recommendation on the economic, social, employment, structural and budgetary policies of Spain (2026)"){.source}
 
 ### Euro Area
 
-- The [OECD](../institutions/oecd.qmd) is referenced in the context of fiscal multiplier estimates and governance of state-owned enterprises. [Debt Sustainability Monitor, February 2026, p. 84](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=84 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}
+- The [OECD](../institutions/oecd.qmd) is referenced for governance data of public corporations in the context of the [Debt Sustainability Monitor](../document-types/debt-sustainability-monitor.qmd). [Debt Sustainability Monitor, February 2026, p. 84](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=84 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}
 
 ## Sources and Licenses
 

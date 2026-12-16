@@ -1,7 +1,7 @@
 ---
 title: "Alert Mechanism Report"
 summary: "The European Commission publishes the Alert Mechanism Report every autumn. It identifies Member States at risk of macroeconomic imbalances using the Macroeconomic Imbalance Procedure scoreboard. The report selects …"
-date-modified: 2026-12-11
+date-modified: 2026-12-16
 ---
 
 ::: {#content .wiki-page}
@@ -11,19 +11,21 @@ date-modified: 2026-12-11
 
 ## Overview
 
-The [European Commission](../institutions/european-commission.qmd) publishes the Alert Mechanism Report every autumn. It identifies Member States at risk of macroeconomic imbalances using the Macroeconomic Imbalance Procedure scoreboard. The report selects countries for in-depth reviews. This card currently draws on one document covering [Greece](../countries/greece.qmd), [Italy](../countries/italy.qmd), [Portugal](../countries/portugal.qmd), and [Spain](../countries/spain.qmd).
+The [European Commission](../institutions/european-commission.qmd) publishes the Alert Mechanism Report every autumn. It identifies Member States at risk of macroeconomic imbalances using the Macroeconomic Imbalance Procedure scoreboard. The report selects countries for in-depth reviews, which informs the [Backstop field 2 - macroeconomic imbalances](../parameters/backstop-field-2-macroeconomic-imbalances.qmd) parameter. This card currently draws on one document covering [Greece](../countries/greece.qmd), [Italy](../countries/italy.qmd), [Portugal](../countries/portugal.qmd), and [Spain](../countries/spain.qmd).
 
 ## Use in SovMoS
 
-The Alert Mechanism Report informs the [Backstop field 2 - macroeconomic imbalances](../parameters/backstop-field-2-macroeconomic-imbalances.qmd) parameter. It confirms the status of the Excessive Imbalance Procedure for course countries. It identifies which members require in-depth reviews to assess if imbalances are aggravating, under correction, or corrected.
+The Alert Mechanism Report informs the [Backstop field 2 - macroeconomic imbalances](../parameters/backstop-field-2-macroeconomic-imbalances.qmd) parameter by selecting members that receive an in-depth review. It provides evidence for [Mean log real growth](../parameters/mean-log-real-growth.qmd), [Domestic inflation](../parameters/domestic-inflation.qmd), [General-government deficit](../parameters/general-government-deficit.qmd), and [Debt due within one year](../parameters/debt-due-within-one-year.qmd) through its scoreboard indicators and narrative analysis.
 
 ## License and Attribution
 
-Reuse is allowed for any purpose if the source is credited and changes are indicated. Credit: © European Union, 2026, with a link to the document. Third-party content inside a document is not covered.
+The document is licensed under CC BY 4.0 (European Commission). Reuse is allowed for any purpose if the source is credited and changes are indicated. Credit: © European Union, 2026, with a link to the document. Third-party content inside a document is not covered.
 
 ## Methods
 
-- The report uses the Macroeconomic Imbalance Procedure scoreboard. It relies on outturn data for 2025 and forecasts for 2026–2027 from the Commission's autumn 2026 forecast. It identifies Member States for in-depth reviews based on an economic reading of the scoreboard. [Alert Mechanism Report, November 2026, p. 2](https://commission.europa.eu/document/download/94311582-d036-4d03-8968-44e7f0628993_en?filename=COM_2026_956_1_EN_ACT_part1_v4.pdf#page=2 "2027 European Semester: Alert Mechanism Report, COM(2026) 956"){.source}
+- The report uses the Macroeconomic Imbalance Procedure scoreboard, which includes indicators such as current account balance, net international investment position, real effective exchange rate, export performance, and nominal unit labour costs. These are used to identify risks of macroeconomic imbalances. [Alert Mechanism Report, November 2026, p. 2](https://commission.europa.eu/document/download/94311582-d036-4d03-8968-44e7f0628993_en?filename=COM_2026_956_1_EN_ACT_part1_v4.pdf#page=2 "2027 European Semester: Alert Mechanism Report, COM(2026) 956"){.source}
+- The report interprets scoreboard data in a forward-looking manner, taking into consideration in-year (2026) economic developments and forecasts for 2026 and 2027 from the Commission 2026 autumn forecast. [Alert Mechanism Report, November 2026, p. 2](https://commission.europa.eu/document/download/94311582-d036-4d03-8968-44e7f0628993_en?filename=COM_2026_956_1_EN_ACT_part1_v4.pdf#page=2 "2027 European Semester: Alert Mechanism Report, COM(2026) 956"){.source}
+- The report includes general government gross debt as a scoreboard indicator. It notes that debt-to-GDP ratios remain high and above pre-pandemic levels in several Member States. [Alert Mechanism Report, November 2026, p. 5](https://commission.europa.eu/document/download/94311582-d036-4d03-8968-44e7f0628993_en?filename=COM_2026_956_1_EN_ACT_part1_v4.pdf#page=5 "2027 European Semester: Alert Mechanism Report, COM(2026) 956"){.source}
 
 ## Documents
 
@@ -31,7 +33,7 @@ Reuse is allowed for any purpose if the source is credited and changes are indic
 
 | Document | Country | Publication Date | Main Topics |
 | --- | --- | --- | --- |
-| [Alert Mechanism Report, November 2026](https://commission.europa.eu/document/download/94311582-d036-4d03-8968-44e7f0628993_en?filename=COM_2026_956_1_EN_ACT_part1_v4.pdf "2027 European Semester: Alert Mechanism Report, COM(2026) 956"){.source} | [Greece](../countries/greece.qmd), [Italy](../countries/italy.qmd), [Portugal](../countries/portugal.qmd), [Spain](../countries/spain.qmd) | 2026-11-24 | Macroeconomic imbalances, in-depth review selection, scoreboard data |
+| [Alert Mechanism Report, November 2026](https://commission.europa.eu/document/download/94311582-d036-4d03-8968-44e7f0628993_en?filename=COM_2026_956_1_EN_ACT_part1_v4.pdf "2027 European Semester: Alert Mechanism Report, COM(2026) 956"){.source} | [Greece](../countries/greece.qmd), [Italy](../countries/italy.qmd), [Portugal](../countries/portugal.qmd), [Spain](../countries/spain.qmd) | 2026-11-24 | Macroeconomic imbalances, scoreboard indicators, in-depth review selection |
 
 :::
 

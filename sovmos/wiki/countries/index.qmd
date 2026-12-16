@@ -14,13 +14,13 @@ One assessment per course country, as a country team would write it: the workboo
 
 | Country | Summary |
 | :-- | :-- |
-| [Austria](austria.qmd) | This assessment draws on the European Commission's Autumn 2026 Economic Forecast (November 2026), Fiscal Statistical Tables (November 2026), Recovery Plan Payment Assessment (September 2026), and the OECD Economic … |
-| [Cyprus](cyprus.qmd) | This assessment draws on the European Commission’s Fiscal Statistical Tables of November 2026, the Autumn 2026 Economic Forecast, the Country Report of June 2026, the Debt Sustainability Monitor of February 2026, and … |
-| [Greece](greece.qmd) | This assessment draws on the European Commission's Autumn 2026 Economic Forecast, the Post-Programme Surveillance Assessments for Spring 2026, the Country-Specific Recommendations for 2026, the Recovery Plan Payment … |
-| [Ireland](ireland.qmd) | This assessment draws on the European Commission's Autumn 2026 Economic Forecast, the Post-Programme Surveillance Assessments for Spring 2026, the 2025 Debt Sustainability Monitor, and the SovMoS Defaults document for … |
-| [Italy](italy.qmd) | This assessment draws on the European Commission's Autumn 2026 Economic Forecast, the Draft Budgetary Plan Opinion for Italy, the 2026 Country-Specific Recommendations, the Recovery Plan Payment Assessment for the tenth … |
-| [Portugal](portugal.qmd) | This assessment draws on the European Commission's Autumn 2026 Economic Forecast, the Recovery Plan Payment Assessment for the tenth instalment, the OECD's 2026 Economic Survey, and the SovMoS Defaults document of … |
-| [Spain](spain.qmd) | This assessment draws on the European Commission's Autumn 2026 Economic Forecast, the Country-Specific Recommendations 2026, the Recovery Plan Payment Assessment 2026, the OECD Economic Survey 2025, and the updated … |
+| [Austria](austria.qmd) | This assessment draws on the European Commission's Autumn 2026 Economic Forecast of November 2026, the Country-Specific Recommendations of June 2026, the Fiscal-Structural Plan Assessment of July 2025, the Recovery Plan … |
+| [Cyprus](cyprus.qmd) | This assessment draws on the European Commission’s Autumn 2026 Economic Forecast, the Country-Specific Recommendations of June 2026, the Recovery Plan Payment Assessment of November 2026, and the updated SovMoS Defaults … |
+| [Greece](greece.qmd) | This assessment draws on the European Commission's Autumn 2026 Economic Forecast, the OECD's Economic Survey of Greece from December 2024, and the SovMoS Defaults document for Greece from November 2026. The LLM … |
+| [Ireland](ireland.qmd) | This assessment draws on the European Commission's Autumn 2026 Economic Forecast, the Country-Specific Recommendations of June 2026, the Recovery Plan Payment Assessment of November 2026, the OECD Economic Survey of … |
+| [Italy](italy.qmd) | This assessment draws on the European Commission's Autumn 2026 Economic Forecast, the Country-Specific Recommendations for 2026, the Recovery Plan Payment Assessment for the tenth instalment, the OECD Economic Survey … |
+| [Portugal](portugal.qmd) | This assessment draws on the European Commission's Alert Mechanism Report 2027, the Draft Budgetary Plan Opinion for 2027, the 2026 Country Report, the Debt Sustainability Monitor 2025, the Fiscal Statistical Tables … |
+| [Spain](spain.qmd) | This assessment draws on the European Commission's Autumn 2026 Economic Forecast, the Country-Specific Recommendations 2026, the Recovery Plan Payment Assessment 2026, the OECD Economic Survey 2025, and the SovMoS … |
 
 :::
 

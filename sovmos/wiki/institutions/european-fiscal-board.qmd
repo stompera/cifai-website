@@ -1,7 +1,7 @@
 ---
 title: "European Fiscal Board"
-summary: "The European Fiscal Board is an independent advisory body. It evaluates how the European Union fiscal framework is implemented. It does not directly supply data for the Sovereign Margin of Safety workbook parameters."
-date-modified: 2026-12-12
+summary: "The European Fiscal Board is an independent advisory body. It evaluates how the EU fiscal framework is implemented. It does not directly supply data for the SovMoS workbook parameters."
+date-modified: 2026-12-16
 ---
 
 ::: {#content .wiki-page}
@@ -11,13 +11,13 @@ date-modified: 2026-12-12
 
 ## Role in SovMoS
 
-The European Fiscal Board is an independent advisory body. It evaluates how the European Union fiscal framework is implemented. It does not directly supply data for the Sovereign Margin of Safety workbook parameters.
+The [European Fiscal Board](../institutions/european-fiscal-board.qmd) is an independent advisory body. It evaluates how the EU fiscal framework is implemented. It does not directly supply data for the SovMoS workbook parameters.
 
 ## Evidence by Country
 
 ### Euro Area
 
-- The European Fiscal Board is invited as an observer to the Debt Sustainability Analysis Working Group. [Debt Sustainability Monitor, February 2026, p. 118](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=118 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}
+- The [European Fiscal Board](../institutions/european-fiscal-board.qmd) is invited as an observer to the Debt Sustainability Analysis (DSA) Working Group. [Debt Sustainability Monitor, February 2026, p. 118](https://economy-finance.ec.europa.eu/document/download/39b3b61d-42c1-46d7-8088-0aad82e8731e_en?filename=ip332_en.pdf#page=118 "Debt Sustainability Monitor 2025, Institutional Paper 332"){.source}
 
 ## Sources and Licenses
 

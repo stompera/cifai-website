@@ -1,7 +1,7 @@
 ---
 title: "European Investment Bank"
-summary: "The European Investment Bank has a limited direct role in the SovMoS workbook. Its loans can appear as official financing."
-date-modified: 2026-12-12
+summary: "The European Investment Bank has a limited direct role in the SovMoS Defaults. Its loans can appear as official financing."
+date-modified: 2026-12-16
 ---
 
 ::: {#content .wiki-page}
@@ -11,37 +11,38 @@ date-modified: 2026-12-12
 
 ## Role in SovMoS
 
-The [European Investment Bank](../institutions/european-investment-bank.qmd) has a limited direct role in the SovMoS workbook. Its loans can appear as official financing.
+The [European Investment Bank](../institutions/european-investment-bank.qmd) has a limited direct role in the [SovMoS Defaults](../document-types/sovmos-defaults.qmd). Its loans can appear as official financing.
 
 ## Evidence by Country
 
 ### [Austria](../countries/austria.qmd)
 
-- The report cites the [European Investment Bank](../institutions/european-investment-bank.qmd) Investment Survey 2025 regarding investment obstacles and business regulation. [Country Report Austria, June 2026, p. 12, p. 56](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=12 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}
+- The [European Investment Bank](../institutions/european-investment-bank.qmd) Investment Survey 2025 reports on investment obstacles and business regulation. [Country Report Austria, June 2026, p. 12](https://economy-finance.ec.europa.eu/document/download/13e824f0-82fe-4184-b3dc-cb1cc9634a28_en?filename=AT_SWD_2026_220_1_EN_autre_document_travail_service_part1_v3.pdf#page=12 "2026 Country Report – Austria (SWD, European Semester Spring Package)"){.source}
 
 ### [Cyprus](../countries/cyprus.qmd)
 
-- The report references the [European Investment Bank](../institutions/european-investment-bank.qmd) Investment Survey, which highlights obstacles to investment in Cyprus, such as availability of skilled staff and energy costs. [Country Report Cyprus, June 2026, p. 46, p. 47](https://economy-finance.ec.europa.eu/document/download/2257b7fc-a2f2-4c46-ba00-25b08406c957_en?filename=SWD_2026_213_1_EN.pdf#page=46 "2026 Country Report – Cyprus (SWD, European Semester Spring Package)"){.source}
+- The [European Investment Bank](../institutions/european-investment-bank.qmd) Investment Survey highlights obstacles to investment in Cyprus, such as the availability of skilled staff and energy costs. [Country Report Cyprus, June 2026, p. 45](https://economy-finance.ec.europa.eu/document/download/2257b7fc-a2f2-4c46-ba00-25b08406c957_en?filename=SWD_2026_213_1_EN.pdf#page=45 "2026 Country Report – Cyprus (SWD, European Semester Spring Package)"){.source}
 
 ### [Greece](../countries/greece.qmd)
 
-- The report cites the [European Investment Bank](../institutions/european-investment-bank.qmd) Investment Survey 2025, which reports on business investment barriers and perceptions in [Greece](../countries/greece.qmd). [Country Report Greece, June 2026, p. 5, p. 13, p. 53](https://economy-finance.ec.europa.eu/document/download/4ab92883-36dd-43a9-a2aa-8791c0302d4e_en?filename=EL_SWD_2026_208_1_EN_autre_document_travail_service_part1_v3.pdf#page=5 "2026 Country Report – Greece (SWD, European Semester Spring Package)"){.source}
+- The [European Investment Bank](../institutions/european-investment-bank.qmd) Investment Survey 2025 indicates that Greek firms perceive compliance with new regulations as a major investment barrier (89% of firms, versus 69% in the EU). [Country Report Greece, June 2026, p. 13](https://economy-finance.ec.europa.eu/document/download/4ab92883-36dd-43a9-a2aa-8791c0302d4e_en?filename=EL_SWD_2026_208_1_EN_autre_document_travail_service_part1_v3.pdf#page=13 "2026 Country Report – Greece (SWD, European Semester Spring Package)"){.source}
 - The [European Investment Bank](../institutions/european-investment-bank.qmd) conducted surveys illustrating that Greek firms perceive compliance with business regulations as a major challenge to investment. [Country-Specific Recommendations Greece, June 2026, p. 8](https://reforms-investments.ec.europa.eu/document/download/02adf981-3c59-4a26-8c82-b66e21d52087_en?filename=EL-COM_2026_208_1_EN_ACT_part1_v4.pdf#page=8 "Recommendation for a Council Recommendation on the economic, social, employment, structural and budgetary policies of Greece (2026)"){.source}
-- The survey references [European Investment Bank](../institutions/european-investment-bank.qmd) data on investment surveys and loan guarantees. [OECD Economic Survey Greece, December 2024, p. 98, p. 120](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/oecd-economic-surveys-greece-2024_26a6b3e5/a35a56b6-en.pdf#page=98 "OECD Economic Surveys: Greece 2024"){.source}
+- The [European Investment Bank](../institutions/european-investment-bank.qmd) Investment Survey provides data on firms' access to finance and regulatory burdens. [OECD Economic Survey Greece, December 2024, p. 98, p. 115](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/oecd-economic-surveys-greece-2024_26a6b3e5/a35a56b6-en.pdf#page=98 "OECD Economic Surveys: Greece 2024"){.source}
 
 ### [Italy](../countries/italy.qmd)
 
-- The report cites a study by the [European Investment Bank](../institutions/european-investment-bank.qmd) on insurance and risk management tools for agriculture. [Country Report Italy, June 2026, p. 103](https://economy-finance.ec.europa.eu/document/download/508668f7-40b0-4a50-a473-339df4f93dbd_en?filename=IT_SWD_2026_212_1_EN_autre_document_travail_service_part1_v5.pdf#page=103 "2026 Country Report – Italy (SWD, European Semester Spring Package)"){.source}
+- The [European Investment Bank](../institutions/european-investment-bank.qmd) has estimated the annual costs of climate change for infrastructure in Italy. [Country Report Italy, June 2026, p. 104](https://economy-finance.ec.europa.eu/document/download/508668f7-40b0-4a50-a473-339df4f93dbd_en?filename=IT_SWD_2026_212_1_EN_autre_document_travail_service_part1_v5.pdf#page=104 "2026 Country Report – Italy (SWD, European Semester Spring Package)"){.source}
 
 ### [Portugal](../countries/portugal.qmd)
 
-- The [European Investment Bank](../institutions/european-investment-bank.qmd) is cited in the context of the EIB Investment Survey, which highlights skills shortages and uncertainty as main investment obstacles for Portuguese firms. [Country Report Portugal, June 2026, p. 57](https://economy-finance.ec.europa.eu/document/download/295e2168-d2a6-4e13-9496-a65e01a24bbb_en?filename=PT_SWD_2026_222_1_EN_autre_document_travail_service_part1_v3.pdf#page=57 "2026 Country Report – Portugal (SWD, European Semester Spring Package)"){.source}
-- The OECD cites the [European Investment Bank](../institutions/european-investment-bank.qmd)’s Investment Survey 2024 for Portugal, which indicates that perceived regulatory burdens weigh on housing investment. [OECD Economic Survey Portugal, January 2026, p. 105, p. 115](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-economic-surveys-portugal-2026_0ea012e6/025b3445-en.pdf#page=105 "OECD Economic Surveys: Portugal 2026"){.source}
-- The survey cites the [European Investment Bank](../institutions/european-investment-bank.qmd)’s assessment of firm investment in Portugal. [OECD Economic Survey Portugal, January 2026, p. 47](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-economic-surveys-portugal-2026_0ea012e6/025b3445-en.pdf#page=47 "OECD Economic Surveys: Portugal 2026"){.source}
+- The [European Investment Bank](../institutions/european-investment-bank.qmd) is cited in the context of investment surveys and support for public investment. [Country Report Portugal, June 2026, p. 56, p. 57](https://economy-finance.ec.europa.eu/document/download/295e2168-d2a6-4e13-9496-a65e01a24bbb_en?filename=PT_SWD_2026_222_1_EN_autre_document_travail_service_part1_v3.pdf#page=56 "2026 Country Report – Portugal (SWD, European Semester Spring Package)"){.source}
+- The [European Investment Bank](../institutions/european-investment-bank.qmd) notes that perceived regulatory burdens weigh on housing investment in Portugal, reflecting weak competition and high construction costs. [OECD Economic Survey Portugal, January 2026, p. 104](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-economic-surveys-portugal-2026_0ea012e6/025b3445-en.pdf#page=104 "OECD Economic Surveys: Portugal 2026"){.source}
+- The [European Investment Bank](../institutions/european-investment-bank.qmd) 2024 Investment Survey for Portugal notes that fewer Portuguese firms are investing compared to European peers. [OECD Economic Survey Portugal, January 2026, p. 47, p. 57](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-economic-surveys-portugal-2026_0ea012e6/025b3445-en.pdf#page=47 "OECD Economic Surveys: Portugal 2026"){.source}
 
 ### [Spain](../countries/spain.qmd)
 
-- The report cites the [European Investment Bank](../institutions/european-investment-bank.qmd) 2025 Investment Survey, which signals that around 20% of Spanish firms expressed concerns with the cost of external financing. [Country Report Spain, June 2026, p. 5](https://economy-finance.ec.europa.eu/document/download/0e4a9572-32a0-47dc-9a50-b27afa86fb1a_en?filename=ES_SWD_2026_209_1_EN_autre_document_travail_service_part1_v4.pdf#page=5 "2026 Country Report – Spain (SWD, European Semester Spring Package)"){.source}
+- The [European Investment Bank](../institutions/european-investment-bank.qmd) Investment Survey signals that around 20% of Spanish firms expressed concerns with the cost of external financing. [Country Report Spain, June 2026, p. 5, p. 53](https://economy-finance.ec.europa.eu/document/download/0e4a9572-32a0-47dc-9a50-b27afa86fb1a_en?filename=ES_SWD_2026_209_1_EN_autre_document_travail_service_part1_v4.pdf#page=5 "2026 Country Report – Spain (SWD, European Semester Spring Package)"){.source}
+- The [European Investment Bank](../institutions/european-investment-bank.qmd) Investment Survey highlights business regulation as a major obstacle to investment. [Country Report Spain, June 2026, p. 5, p. 53](https://economy-finance.ec.europa.eu/document/download/0e4a9572-32a0-47dc-9a50-b27afa86fb1a_en?filename=ES_SWD_2026_209_1_EN_autre_document_travail_service_part1_v4.pdf#page=5 "2026 Country Report – Spain (SWD, European Semester Spring Package)"){.source}
 
 ## Sources and Licenses
 

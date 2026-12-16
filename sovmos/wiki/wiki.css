@@ -1,6 +1,6 @@
 /* Styles of the SovMoS wiki pages on the CIFAI website.
    scripts/export-quarto.py copies this file to <website>/sovmos/wiki/wiki.css.
-   It builds on the website's styles.css: PT Serif (PT Mono for labels), the dark gradient, white
+   It builds on the website's styles.css: Space Grotesk, the dark gradient, white
    headings, lilac text and thin rules; Quarto runs in minimal mode, so every
    element of a wiki page is styled here. */
 
@@ -19,9 +19,9 @@ body.wiki #title-block-header {
 }
 body.wiki #title-block-header .title {
   font-size: clamp(2.6rem, 5vw, 4.5rem);
-  font-weight: 700;
-  line-height: 1.05;
-  letter-spacing: -.02em;
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -.06em;
 }
 body.wiki #title-block-header .description,
 body.wiki #title-block-header .subtitle {
@@ -43,14 +43,15 @@ body.wiki #title-block-header .subtitle {
 .wiki-page ol,
 .wiki-page blockquote { max-width: 46em; margin: 0 0 1.1em; }
 .wiki-page li { margin-bottom: .4em; }
-.wiki-page strong { color: var(--heading); font-weight: 700; }
+.wiki-page strong { color: var(--heading); font-weight: 600; }
 
 /* The trail back to the collection and the wiki's start page */
 .wiki-trail {
   display: inline-block;
   margin: 1.25rem 0 2.5rem;
-  font-family: var(--mono-font);
   font-size: .875rem;
+  font-weight: 500;
+  letter-spacing: .025em;
   color: var(--text);
 }
 .wiki-trail a { text-decoration: none; }
@@ -62,16 +63,16 @@ body.wiki #title-block-header .subtitle {
   border-top: 1px solid var(--rule);
   color: var(--heading);
   font-size: clamp(1.75rem, 2.8vw, 2.5rem);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.1;
-  letter-spacing: -.02em;
+  letter-spacing: -.05em;
 }
 .wiki-page h3 {
   margin: 2.25rem 0 .75rem;
   color: var(--heading);
   font-size: clamp(1.25rem, 1.8vw, 1.5rem);
-  font-weight: 700;
-  letter-spacing: -.01em;
+  font-weight: 600;
+  letter-spacing: -.03em;
 }
 .wiki-page h2 a, .wiki-page h3 a { text-decoration: none; }
 .wiki-page h2 a:hover, .wiki-page h3 a:hover { text-decoration: underline; text-underline-offset: .2em; }
@@ -86,8 +87,8 @@ body.wiki #title-block-header .subtitle {
   border: 1px solid var(--rule);
   border-radius: 2rem;
   color: var(--source);
-  font-family: var(--mono-font);
-  font-size: .75em;
+  font-size: .8em;
+  font-weight: 500;
   text-decoration: none;
   white-space: normal;
   -webkit-box-decoration-break: clone;
@@ -116,7 +117,7 @@ body.wiki #title-block-header .subtitle {
   padding: .7rem .9rem;
   border-bottom: 1px solid rgb(236 219 255 / 55%);
   color: var(--heading);
-  font-weight: 700;
+  font-weight: 600;
   text-align: left;
   vertical-align: bottom;
 }

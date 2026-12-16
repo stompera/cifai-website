@@ -1,7 +1,7 @@
 ---
 title: "Refinancing need"
-summary: "The Refinancing need ($n_t$) measures the total amount of borrowing a state must raise in the target year (2027) to cover maturing debt and the general-government deficit. It is a computed parameter in the workbook, not …"
-date-modified: 2026-12-12
+summary: "The Refinancing need is the amount of new borrowing a state must raise in the target year to cover maturing debt and the general-government deficit. It is a computed parameter in the workbook, not set directly. The …"
+date-modified: 2026-12-16
 ---
 
 ::: {#content .wiki-page}
@@ -11,34 +11,30 @@ date-modified: 2026-12-12
 
 ## In SovMoS
 
-The **Refinancing need** ($n_t$) measures the total amount of borrowing a state must raise in the target year (2027) to cover maturing debt and the general-government deficit. It is a computed parameter in the workbook, not set directly. The formula is:
-
-$ \text{Refinancing need} = \frac{\text{Debt due within one year}}{1 + \text{Projected nominal growth to the target year}} + \text{General-government deficit} $
-
-The inputs are [Debt due within one year](../parameters/debt-due-within-one-year.qmd), [Projected nominal growth to the target year](../parameters/projected-nominal-growth-to-the-target-year.qmd), and [General-government deficit](../parameters/general-government-deficit.qmd). The refinancing need determines the country's position relative to the **fragile band**. A higher refinancing need moves the country toward, into, or through the fragile band, increasing the risk of a debt run. The parameter is expressed as a percentage of GDP.
+The **Refinancing need** is the amount of new borrowing a state must raise in the target year to cover maturing debt and the general-government deficit. It is a computed parameter in the workbook, not set directly. The formula is: debt due within one year divided by (1 + projected nominal growth to the target year), plus the general-government deficit. The unit is percent of GDP. A higher refinancing need moves the country toward, into, or through the fragile band, increasing the risk of a run on the country's debt.
 
 ## The Check Before the Choice
 
-The refinancing need is computed from its three inputs. Therefore, the checks apply to those inputs:
-
-1.  **[Debt due within one year](../parameters/debt-due-within-one-year.qmd)**: Check if the debt falling due must be refinanced in the market (Check 1) and if the year-end value accurately reflects the target year's redemption profile (Check 2).
-2.  **[Projected nominal growth to the target year](../parameters/projected-nominal-growth-to-the-target-year.qmd)**: Check if the value is a nominal GDP growth rate for 2027 (Check 1) and if more recent forecasts change the outlook (Check 2).
-3.  **[General-government deficit](../parameters/general-government-deficit.qmd)**: Check if the value is the overall deficit of 2027 consistent with the planned primary surplus (Check 1) and if more recent budgets or forecasts change the outlook (Check 2).
-
-If any input fails its checks, the computed refinancing need will also be inaccurate. The team must adjust the underlying inputs to correct the refinancing need.
+The refinancing need is derived from three inputs: [Debt due within one year](../parameters/debt-due-within-one-year.qmd), [Projected nominal growth to the target year](../parameters/projected-nominal-growth-to-the-target-year.qmd), and [General-government deficit](../parameters/general-government-deficit.qmd). The model assumes that the debt falling due must be refinanced in the market, scaled by nominal growth, and that the deficit must be financed. The check focuses on the validity of these inputs. If the default for debt due fails to account for changes in financing behavior (such as a rising share of short-term bills or depletion of cash buffers), or if the projected growth or deficit is inconsistent with the latest budgetary plans, the resulting refinancing need will be inaccurate. The alternatives are the alternatives for the three input parameters.
 
 ## Methods by Document Type
 
 ### [SovMoS Defaults](../document-types/sovmos-defaults.qmd)
 
-- The [SovMoS Defaults](../document-types/sovmos-defaults.qmd) documents compute the refinancing need for each country using the formula: debt due within one year divided by projected nominal growth to the target year, plus the general-government deficit of the target year. [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Cyprus, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Greece, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Ireland, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Italy, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Portugal, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- The refinancing need is computed as debt due within one year divided by projected nominal growth to the target year, plus the general-government deficit of the target year. [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- The refinancing need is computed as debt due within one year divided by projected nominal growth to the target year, plus the general-government deficit of the target year. [SovMoS Defaults Cyprus, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- The refinancing need is computed as debt due within one year divided by projected nominal growth to the target year, plus the general-government deficit of the target year. [SovMoS Defaults Greece, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- The refinancing need is computed as debt due within one year divided by projected nominal growth to the target year, plus the general-government deficit of the target year. [SovMoS Defaults Ireland, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- The refinancing need is computed as debt due within one year divided by projected nominal growth to the target year, plus the general-government deficit of the target year. [SovMoS Defaults Italy, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- The refinancing need is computed as debt due within one year divided by projected nominal growth to the target year, plus the general-government deficit of the target year. [SovMoS Defaults Portugal, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- The refinancing need is computed as debt due within one year divided by projected nominal growth to the target year, plus the general-government deficit of the target year. [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
 
 ## Institutions and Data Sources
 
-- **[European Central Bank](../institutions/european-central-bank.qmd)**: Provides Government Finance Statistics (GFS) for debt due within one year, which is a key input for the refinancing need. [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Cyprus, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Greece, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Italy, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Portugal, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
-- **[Eurostat](../institutions/eurostat.qmd)**: Used to fill gaps in debt due within one year data, particularly for Ireland. [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Cyprus, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Greece, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Ireland, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Italy, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Portugal, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
-- **[International Monetary Fund](../institutions/international-monetary-fund.qmd)**: Provides the World Economic Outlook (WEO) data for projected nominal growth and general-government deficit, which are key inputs for the refinancing need. [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Cyprus, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Greece, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Ireland, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Italy, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Portugal, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
-- **[World Bank](../institutions/world-bank.qmd)**: Provides quarterly public sector debt statistics to fill gaps in debt due data. [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Greece, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Italy, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Portugal, November 2026](../../dashboard/ "SovMoS dashboard"){.source} [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- **[European Central Bank](../institutions/european-central-bank.qmd)**: Provides Government Finance Statistics (GFS) for debt due within one year, which is an input to the refinancing need. [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- **[Eurostat](../institutions/eurostat.qmd)**: Used to fill gaps in debt due within one year data, an input to the refinancing need. [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- **[International Monetary Fund](../institutions/international-monetary-fund.qmd)**: Provides World Economic Outlook (WEO) data for projected nominal growth and general-government deficit, which are inputs to the refinancing need. [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
+- **[World Bank](../institutions/world-bank.qmd)**: Provides quarterly public sector debt statistics to fill gaps in debt due within one year data, an input to the refinancing need. [SovMoS Defaults Cyprus, November 2026](../../dashboard/ "SovMoS dashboard"){.source}
 
 ## Country Overview
 
@@ -46,13 +42,13 @@ If any input fails its checks, the computed refinancing need will also be inaccu
 
 | Country | Default (as-of month) | Alternatives reported | Source |
 | --- | --- | --- | --- |
-| [Austria](../countries/austria.qmd) | 15.42% of GDP (November 2026) | None | [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
-| [Cyprus](../countries/cyprus.qmd) | 3.03% of GDP (November 2026) | None | [SovMoS Defaults Cyprus, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
-| [Greece](../countries/greece.qmd) | 9.72% of GDP (November 2026) | None | [SovMoS Defaults Greece, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
-| [Ireland](../countries/ireland.qmd) | 6.52% of GDP (November 2026) | None | [SovMoS Defaults Ireland, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
-| [Italy](../countries/italy.qmd) | 28.37% of GDP (November 2026) | None | [SovMoS Defaults Italy, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
-| [Portugal](../countries/portugal.qmd) | 23.23% of GDP (November 2026) | None | [SovMoS Defaults Portugal, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
-| [Spain](../countries/spain.qmd) | 15.75% of GDP (November 2026) | None | [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+| [Austria](../countries/austria.qmd) | 15.42% (November 2026) | None | [SovMoS Defaults Austria, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+| [Cyprus](../countries/cyprus.qmd) | 3.03% (November 2026) | None | [SovMoS Defaults Cyprus, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+| [Greece](../countries/greece.qmd) | 9.72% (November 2026) | None | [SovMoS Defaults Greece, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+| [Ireland](../countries/ireland.qmd) | 6.52% (November 2026) | None | [SovMoS Defaults Ireland, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+| [Italy](../countries/italy.qmd) | 28.37% (November 2026) | None | [SovMoS Defaults Italy, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+| [Portugal](../countries/portugal.qmd) | 23.23% (November 2026) | None | [SovMoS Defaults Portugal, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
+| [Spain](../countries/spain.qmd) | 15.75% (November 2026) | None | [SovMoS Defaults Spain, November 2026](../../dashboard/ "SovMoS dashboard"){.source} |
 
 :::
 

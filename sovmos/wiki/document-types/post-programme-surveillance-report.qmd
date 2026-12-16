@@ -1,7 +1,7 @@
 ---
 title: "Post-Programme Surveillance Report"
-summary: "The European Commission issues Post-Programme Surveillance Reports every spring and autumn for countries that have received financial assistance, including Cyprus, Greece, Ireland, and Portugal. These reports evaluate …"
-date-modified: 2026-12-12
+summary: "The European Commission issues Post-Programme Surveillance Reports every spring and autumn for countries that received financial assistance, including Cyprus, Greece, Ireland, Portugal, and Spain. These reports evaluate …"
+date-modified: 2026-12-16
 ---
 
 ::: {#content .wiki-page}
@@ -11,20 +11,20 @@ date-modified: 2026-12-12
 
 ## Overview
 
-The European Commission issues Post-Programme Surveillance Reports every spring and autumn for countries that have received financial assistance, including Cyprus, Greece, Ireland, and Portugal. These reports evaluate the economic, fiscal, and financial situations of these member states to ensure their capacity to service debt. The card currently draws on one document covering the Spring 2026 assessments.
+The European Commission issues Post-Programme Surveillance Reports every spring and autumn for countries that received financial assistance, including Cyprus, Greece, Ireland, Portugal, and Spain. These reports evaluate the economic, fiscal, and financial situations of these member states to ensure their capacity to service debt. They cover repayment capacity, official loans, and financing needs. This card currently draws on one document covering Ireland, Greece, Cyprus, and Portugal.
 
 ## Use in SovMoS
 
-This document type informs the SovMoS workbook parameters related to growth, inflation, fiscal balances, and debt sustainability. It provides evidence for [Mean log real growth](../parameters/mean-log-real-growth.qmd), [Volatility of log nominal growth](../parameters/volatility-of-log-nominal-growth.qmd), [Domestic inflation](../parameters/domestic-inflation.qmd), and [Projected nominal growth to the target year](../parameters/projected-nominal-growth-to-the-target-year.qmd) based on the Commission's economic forecasts. It supports the assessment of [General-government deficit](../parameters/general-government-deficit.qmd), [Planned primary surplus](../parameters/planned-primary-surplus.qmd), and [Maximum primary surplus](../parameters/maximum-primary-surplus.qmd) by detailing fiscal risks and projections. For debt analysis, it offers data on [Debt due within one year](../parameters/debt-due-within-one-year.qmd), including cash buffers and refinancing needs. It also informs [Backstop field 3 - fiscal sustainability](../parameters/backstop-field-3-fiscal-sustainability.qmd) through references to the Debt Sustainability Monitor and [Backstop field 4 - sound policies](../parameters/backstop-field-4-sound-policies.qmd) by assessing policy implementation and structural reforms.
+This document type informs the SovMoS workbook parameters related to growth, inflation, fiscal balances, and debt sustainability. It provides evidence for [Mean log real growth](../parameters/mean-log-real-growth.qmd), [Volatility of log nominal growth](../parameters/volatility-of-log-nominal-growth.qmd), [Domestic inflation](../parameters/domestic-inflation.qmd), [General-government deficit](../parameters/general-government-deficit.qmd), [Planned primary surplus](../parameters/planned-primary-surplus.qmd), and [Maximum primary surplus](../parameters/maximum-primary-surplus.qmd). It also supplies data on [Debt due within one year](../parameters/debt-due-within-one-year.qmd) and sets the [Backstop field 3 - fiscal sustainability](../parameters/backstop-field-3-fiscal-sustainability.qmd) based on the Commission’s Debt Sustainability Monitor.
 
 ## License and Attribution
 
-Reuse is allowed for any purpose if the source is credited and changes are indicated, under the CC BY 4.0 license (Commission Decision 2011/833/EU on the reuse of Commission documents). Credit must be given as: © European Union, &lt;year&gt;, with a link to the document. Third-party content inside a document is not covered by this license.
+Reuse is allowed for any purpose if the source is credited and changes are indicated, under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Credit must be given as: © European Union, 2026, with a link to the document. Third-party content inside a document is not covered by this license.
 
 ## Methods
 
-- The macroeconomic and budgetary projections are taken from the Commission’s Spring 2026 Economic Forecast, with a data cut-off date of 4 May 2026. [Post-Programme Surveillance, June 2026, p. 2](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf#page=2 "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source}
-- The report references the Commission’s Debt Sustainability Monitor 2025 for fiscal sustainability risks and gross financing needs. [Post-Programme Surveillance, June 2026, p. 5, 10, 14, 15, 18](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf#page=5 "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source}
+- The macroeconomic and budgetary projections are taken from the Commission’s Spring 2026 Economic Forecast, with a cut-off date of 4 May 2026. [Post-Programme Surveillance, June 2026, p. 2](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf#page=2 "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source}
+- The assessments reference the Commission’s Debt Sustainability Monitor 2025 for medium-term and long-term fiscal sustainability risk categories. [Post-Programme Surveillance, June 2026, p. 5, 10, 15, 18](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf#page=5 "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source}
 
 ## Documents
 
@@ -32,7 +32,7 @@ Reuse is allowed for any purpose if the source is credited and changes are indic
 
 | Document | Country | Publication Date | Main Topics |
 | --- | --- | --- | --- |
-| [Post-Programme Surveillance, June 2026](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source} | [Cyprus](../countries/cyprus.qmd), [Greece](../countries/greece.qmd), [Ireland](../countries/ireland.qmd), [Portugal](../countries/portugal.qmd) | 2026-06-03 | Post-programme surveillance assessments, debt servicing capacity, fiscal and economic projections |
+| [Post-Programme Surveillance, June 2026](https://economy-finance.ec.europa.eu/document/download/79291544-f3e6-4cea-aa84-6e2037ca5f12_en?filename=C_2026_4000_1_EN_ACT_part1_v4.pdf "Post-Programme Surveillance Assessments – Spring 2026, C(2026) 4000"){.source} | [Cyprus](../countries/cyprus.qmd), [Greece](../countries/greece.qmd), [Ireland](../countries/ireland.qmd), [Portugal](../countries/portugal.qmd) | 2026-06-03 | Post-programme surveillance, debt sustainability, fiscal risks, economic forecasts |
 
 :::
 

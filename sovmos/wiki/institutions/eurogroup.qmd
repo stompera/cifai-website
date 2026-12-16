@@ -1,7 +1,7 @@
 ---
 title: "Eurogroup"
-summary: "The Eurogroup consists of the finance ministers of the euro area. It coordinates fiscal policy among member states. It also governs the European Stability Mechanism."
-date-modified: 2026-12-11
+summary: "The Eurogroup consists of the finance ministers of the euro area. It coordinates fiscal policy among member states and governs the European Stability Mechanism. It does not directly supply data for the SovMoS workbook …"
+date-modified: 2026-12-16
 ---
 
 ::: {#content .wiki-page}
@@ -11,7 +11,7 @@ date-modified: 2026-12-11
 
 ## Role in SovMoS
 
-The Eurogroup consists of the finance ministers of the euro area. It coordinates fiscal policy among member states. It also governs the [European Stability Mechanism](../institutions/european-stability-mechanism.qmd).
+The Eurogroup consists of the finance ministers of the euro area. It coordinates fiscal policy among member states and governs the [European Stability Mechanism](../institutions/european-stability-mechanism.qmd). It does not directly supply data for the SovMoS workbook parameters.
 
 ## Evidence by Country
 
@@ -21,7 +21,7 @@ The Eurogroup consists of the finance ministers of the euro area. It coordinates
 
 ### [Cyprus](../countries/cyprus.qmd)
 
-- The Eurogroup received the Draft Budgetary Plan of Cyprus on 15 October 2026. [Draft Budgetary Plan Opinion Cyprus, November 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/85a9b388-a1d8-496e-8254-6fdfa780c0d4_en?filename=C_2026_9501_1_EN_Cyprus_v2.pdf#page=3 "Commission opinion on the 2027 draft budgetary plan of Cyprus"){.source}
+- The Eurogroup received the Draft Budgetary Plan of Cyprus for 2027 on 15 October 2026. [Draft Budgetary Plan Opinion Cyprus, November 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/85a9b388-a1d8-496e-8254-6fdfa780c0d4_en?filename=C_2026_9501_1_EN_Cyprus_v2.pdf#page=3 "Commission opinion on the 2027 draft budgetary plan of Cyprus"){.source}
 
 ### [Greece](../countries/greece.qmd)
 
@@ -29,19 +29,19 @@ The Eurogroup consists of the finance ministers of the euro area. It coordinates
 
 ### [Ireland](../countries/ireland.qmd)
 
-- The Eurogroup received Ireland's Draft Budgetary Plan for 2027 on 15 October 2026, alongside the [European Commission](../institutions/european-commission.qmd). [Draft Budgetary Plan Opinion Ireland, November 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/7ec14784-b89f-4268-86c2-d9c5f416d619_en?filename=C_2026_9507_1_EN_Ireland_v2.pdf#page=3 "Commission opinion on the 2027 draft budgetary plan of Ireland"){.source}
+- The Eurogroup received the Draft Budgetary Plan from Ireland on 15 October 2026. [Draft Budgetary Plan Opinion Ireland, November 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/7ec14784-b89f-4268-86c2-d9c5f416d619_en?filename=C_2026_9507_1_EN_Ireland_v2.pdf#page=3 "Commission opinion on the 2027 draft budgetary plan of Ireland"){.source}
 
 ### [Italy](../countries/italy.qmd)
 
-- The Eurogroup received the Draft Budgetary Plan from [Italy](../countries/italy.qmd) on 15 October 2026. [Draft Budgetary Plan Opinion Italy, November 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/ee76c5c3-f8b2-4610-b9f4-d7d59a151990_en?filename=C_2026_9508_1_EN_Italy_v2.pdf#page=3 "Commission opinion on the 2027 draft budgetary plan of Italy"){.source}
+- Italy submitted its Draft Budgetary Plan for 2027 to the European Commission and the Eurogroup on 15 October 2026. [Draft Budgetary Plan Opinion Italy, November 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/ee76c5c3-f8b2-4610-b9f4-d7d59a151990_en?filename=C_2026_9508_1_EN_Italy_v2.pdf#page=3 "Commission opinion on the 2027 draft budgetary plan of Italy"){.source}
 
 ### [Portugal](../countries/portugal.qmd)
 
-- The Eurogroup received the Draft Budgetary Plan from Portugal alongside the [European Commission](../institutions/european-commission.qmd). [Draft Budgetary Plan Opinion Portugal, November 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/8a24e498-16cb-4766-8643-a8e11ba9e1f6_en?filename=C_2026_9514_1_EN_Portugal_v2.pdf#page=3 "Commission opinion on the 2027 draft budgetary plan of Portugal"){.source}
+- The Eurogroup received the Draft Budgetary Plan of [Portugal](../countries/portugal.qmd) for 2027 on 9 October 2026. [Draft Budgetary Plan Opinion Portugal, November 2026, p. 3](https://economy-finance.ec.europa.eu/document/download/8a24e498-16cb-4766-8643-a8e11ba9e1f6_en?filename=C_2026_9514_1_EN_Portugal_v2.pdf#page=3 "Commission opinion on the 2027 draft budgetary plan of Portugal"){.source}
 
 ### Euro Area
 
-- Member States submit their Draft Budgetary Plans to the [Eurogroup](../institutions/eurogroup.qmd) and the [European Commission](../institutions/european-commission.qmd). [Fiscal Policy Assessment, November 2026, p. 9](https://economy-finance.ec.europa.eu/document/download/5920a7eb-63f1-490d-9343-0ab43e3f9fde_en?filename=COM_2026_1050_1_EN_ACT_Fiscal-Communication_v3.pdf#page=9 "Assessment of Member States&#x27; fiscal policies and prospects for the euro area and the EU as a whole for 2026 and 2027, COM(2026) 1050"){.source}
+- The Eurogroup received Draft Budgetary Plans from euro area Member States. [Fiscal Policy Assessment, November 2026, p. 9](https://economy-finance.ec.europa.eu/document/download/5920a7eb-63f1-490d-9343-0ab43e3f9fde_en?filename=COM_2026_1050_1_EN_ACT_Fiscal-Communication_v3.pdf#page=9 "Assessment of Member States&#x27; fiscal policies and prospects for the euro area and the EU as a whole for 2026 and 2027, COM(2026) 1050"){.source}
 
 ## Sources and Licenses
 
