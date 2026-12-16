@@ -237,6 +237,8 @@ h1 { font-weight: 400; }
 .person h3 a:hover { text-decoration-color: var(--heading); }
 .person h3 a::after { content: "\2192"; display: inline-block; margin-left: .35em; font-weight: 400; }
 .role { font-family: var(--mono-font); font-size: .875rem; color: var(--text); }
+.person .who { flex: 1 1 18rem; }
+.affiliation { display: block; margin-top: .45rem; font-size: .875rem; line-height: 1.4; color: var(--text); }
 /* A person's page: name in the cover, label under it */
 .person-page .fullname { margin-top: 0; font-size: clamp(3.4rem, 7vw, 6.5rem); line-height: 1; }
 
