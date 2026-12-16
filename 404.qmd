@@ -1,0 +1,17 @@
+---
+title: "Page not found"
+---
+
+::: {#content .legal-page}
+::: wrap
+
+# Page not found.
+
+::: reading
+This page does not exist, or not yet. The wiki and some project pages are published once the countries and companies assessed have commented.
+
+[Back to home](/index.qmd){.read-more}
+:::
+
+:::
+:::

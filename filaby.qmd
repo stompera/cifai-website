@@ -3,7 +3,7 @@ title: "FiLaby — Financial transactions in multinational groups"
 description: "Assessing intra-group loans and deposits in multinational groups, a matter of corporate and tax governance, in the FiLaby project."
 ---
 
-::: {#content}
+::: {#content .filaby-page}
 
 ::: {.cover role="region" aria-label="FiLaby cover"}
 ::: {.wrap .cover-inner}

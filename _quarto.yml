@@ -10,6 +10,13 @@ project:
 website:
   title: "CIFAI — Civic Financial Analysis with AI"
   description: "Civic Financial Analysis with AI at Humboldt-Universität zu Berlin."
+  site-url: https://cifai.org
+  favicon: assets/images/favicon-32.png
+  # Link previews (LinkedIn, Slack, email): one card for every page
+  image: assets/images/cifai-card.png
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
   navbar:
     left:
       - href: index.qmd
@@ -28,6 +35,7 @@ format:
     css: styles.css
     include-in-header: _includes/head.html
     include-before-body: _includes/header.html
+    include-after-body: _includes/footer.html
     lang: en
     # Keep heading ids on the headings instead of wrapping them in <section>.
     section-divs: false
