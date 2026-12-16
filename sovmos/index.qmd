@@ -10,13 +10,13 @@ description: "Assessing euro-area countries' access to bond markets in the SovMo
 ::: cover-grid
 # [SovMoS]{.initials} [**Sovereign Margin`<br>`{=html} of Safety**.]{.fullname}
 
-![](../assets/images/mobius_SovMoS.png){.sculpture width="1200" height="1046" fig-alt="Möbius strip made of letters, with SOVMOS on its front bend"}
+![](../assets/images/mobius_SovMoS.webp){.sculpture width="1200" height="1046" fig-alt="Möbius strip made of letters, with SOVMOS on its front bend"}
 :::
 
 ::: cover-foot
 ::: cover-actions
 [Open the dashboard](dashboard/index.html){.back-link}
-[Read the wiki]{.back-link .is-disabled aria-disabled="true" title="Published once the embassies have commented"}
+[Read the wiki](wiki/index.qmd){.back-link}
 [Back to home](../index.qmd){.back-link}
 :::
 :::
@@ -58,7 +58,7 @@ The underlying method is the project's own (Scheuch and Stomper, 2026). It is pu
 ::: reading
 For the students, the assessment is a first-hand reckoning with an arithmetic in which fiscal discipline and economic growth are intertwined. SovMoS assigns no ratings and publishes no opinion about where a country is heading. What is published is the students' own work: they set the inputs, and the dashboard shows the results. A team at HU Berlin provides academic support.
 
-[Open the dashboard](dashboard/index.html){.read-more} [Read the wiki]{.read-more .is-disabled aria-disabled="true" title="Published once the embassies have commented"}
+[Open the dashboard](dashboard/index.html){.read-more} [Read the wiki](wiki/index.qmd){.read-more}
 :::
 :::
 :::

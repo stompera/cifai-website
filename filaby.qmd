@@ -10,7 +10,7 @@ description: "Assessing intra-group loans and deposits in multinational groups, 
 ::: cover-grid
 # [FiLaby]{.initials} [**Financial transactions`<br>`{=html} in multinational groups**.]{.fullname}
 
-![](assets/images/mobius_FILABY.png){.sculpture width="1200" height="1043" fig-alt="Möbius strip made of letters, with FILABY on its front bend"}
+![](assets/images/mobius_FILABY.webp){.sculpture width="1200" height="1043" fig-alt="Möbius strip made of letters, with FILABY on its front bend"}
 :::
 
 ::: cover-foot

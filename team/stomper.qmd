@@ -10,7 +10,7 @@ description: "Alex Stomper, Professor of Financial Economics at HU Berlin."
 ::: cover-grid
 # [**Alex Stomper**]{.fullname} [Professor of Financial Economics]{.about .about-below}
 
-![](../assets/images/mobius_CIFAI.png){.sculpture width="1200" height="1039" fig-alt="Möbius strip made of letters, with CIFAI on its front bend"}
+![](../assets/images/mobius_CIFAI.webp){.sculpture width="1200" height="1039" fig-alt="Möbius strip made of letters, with CIFAI on its front bend"}
 :::
 
 ::: cover-foot

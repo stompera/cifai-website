@@ -10,7 +10,7 @@ description: "How CIFAI embeds large language models in workflows of financial a
 ::: cover-grid
 # [Workflows]{.initials} [**with AI**.]{.fullname}
 
-![](assets/images/mobius_CIFAI.png){.sculpture width="1200" height="1039" fig-alt="Möbius strip made of letters, with CIFAI on its front bend"}
+![](assets/images/mobius_CIFAI.webp){.sculpture width="1200" height="1039" fig-alt="Möbius strip made of letters, with CIFAI on its front bend"}
 :::
 
 ::: cover-foot

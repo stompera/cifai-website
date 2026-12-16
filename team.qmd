@@ -10,7 +10,7 @@ description: "The CIFAI core team. CIFAI's projects, SovMoS and FiLaby, are run 
 ::: cover-grid
 # [Team]{.initials}
 
-![](assets/images/mobius_CIFAI.png){.sculpture width="1200" height="1039" fig-alt="Möbius strip made of letters, with CIFAI on its front bend"}
+![](assets/images/mobius_CIFAI.webp){.sculpture width="1200" height="1039" fig-alt="Möbius strip made of letters, with CIFAI on its front bend"}
 :::
 
 ::: cover-foot
