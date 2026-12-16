@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<!-- Password prompt for the SovMoS wiki and dashboard, in the CIFAI design.
+     The publish workflow encrypts those pages with StatiCrypt and wraps them in this template.
+     Placeholders of the form /*[|name|]*/0 are filled in by StatiCrypt. Paths are absolute:
+     the site is served from the root of cifai.org. -->
+<html lang="en" class="staticrypt-html">
+<head>
+    <meta charset="utf-8">
+    <title>/*[|template_title|]*/0</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta http-equiv="cache-control" content="max-age=0">
+    <meta http-equiv="cache-control" content="no-cache">
+    <meta http-equiv="expires" content="0">
+    <meta http-equiv="pragma" content="no-cache">
+    <link rel="preload" href="/assets/fonts/PTSerif-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/PTSerif-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <link rel="stylesheet" href="/styles.css">
+    <style>
+        .hidden { display: none !important; }
+        .staticrypt-body { min-height: 100svh; display: flex; flex-direction: column; }
+        .gate { flex: 1; padding-top: 4.25rem; display: grid; place-items: center; }
+        .gate-box { width: min(100%, 26rem); padding-block: 3rem; }
+        .gate-box h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); font-weight: 700; letter-spacing: -.02em; line-height: 1.04; }
+        .gate-box .reading { margin: 1rem 0 2rem; }
+        .gate-field { display: flex; border: 1px solid #656565; border-radius: 2rem; margin-bottom: 1rem; }
+        .gate-field:focus-within { border-color: white; }
+        .gate-field input {
+            flex: 1; min-width: 0; padding: .8rem 1.2rem; border: 0; outline: 0;
+            background: transparent; color: white; font-family: var(--mono-font); font-size: .9375rem;
+        }
+        .gate-field input::placeholder { color: #9c9c9c; }
+        .gate-toggle {
+            padding: 0 1.2rem; border: 0; background: transparent; color: #b9aecb;
+            font-family: var(--mono-font); font-size: .8125rem; cursor: pointer;
+        }
+        .gate-toggle:hover { color: white; }
+        .gate-remember { display: flex; align-items: center; gap: .6rem; margin-bottom: 1.5rem; color: var(--text); font-size: .9375rem; }
+        .gate-remember input { width: 1rem; height: 1rem; accent-color: #cdb8f5; }
+        .gate-submit { color: inherit; background: transparent; cursor: pointer; }
+        .gate-error { margin-top: 1rem; color: #f0656a; font-size: .9375rem; }
+        .gate-spinner { flex: 1; display: grid; place-items: center; }
+        .gate-spinner::after {
+            content: ""; width: 2rem; height: 2rem; border-radius: 50%;
+            border: 2px solid #656565; border-right-color: transparent; animation: spin .75s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+</head>
+<body class="staticrypt-body">
+    <header class="masthead">
+        <nav class="wrap" aria-label="Page navigation">
+            <a class="wordmark" href="/index.html" aria-label="CIFAI home">CIFAI</a>
+            <div class="links">
+                <a href="/sovmos/index.html">SovMoS</a>
+                <a href="/filaby.html">FiLaby</a>
+                <a href="/team.html">Team</a>
+                <a href="/workflows.html">Workflows</a>
+            </div>
+        </nav>
+    </header>
+
+    <div id="staticrypt_loading" class="gate-spinner"></div>
+
+    <main id="staticrypt_content" class="wrap gate hidden">
+        <div class="gate-box">
+            <h1>/*[|template_title|]*/0</h1>
+            <p class="reading">/*[|template_instructions|]*/0</p>
+            <form id="staticrypt-form" action="#" method="post">
+                <div class="gate-field">
+                    <input id="staticrypt-password" type="password" name="password"
+                           placeholder="/*[|template_placeholder|]*/0" autocomplete="current-password" autofocus>
+                    <button type="button" id="gate-toggle" class="gate-toggle">/*[|template_toggle_show|]*/0</button>
+                </div>
+                <label id="staticrypt-remember-label" class="gate-remember hidden">
+                    <input id="staticrypt-remember" type="checkbox" name="remember" checked>
+                    /*[|template_remember|]*/0
+                </label>
+                <button type="submit" class="back-link gate-submit">/*[|template_button|]*/0</button>
+                <p id="gate-error" class="gate-error hidden" role="alert">/*[|template_error|]*/0</p>
+            </form>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>CIFAI · HU Berlin</span>
+            <span class="footer-links"><a href="/imprint.html">Legal notice</a> <a href="/privacy.html">Privacy</a></span>
+        </div>
+    </footer>
+
+    <script>
+        // Filled in by StatiCrypt when it encrypts a page.
+        const staticryptInitiator = /*[|js_staticrypt|]*/ 0;
+        const templateToggleAltShow = "/*[|template_toggle_show|]*/0",
+            templateToggleAltHide = "/*[|template_toggle_hide|]*/0",
+            isRememberEnabled = /*[|is_remember_enabled|]*/ 0,
+            staticryptConfig = /*[|staticrypt_config|]*/ 0;
+
+        const templateConfig = {
+            rememberExpirationKey: "staticrypt_expiration",
+            rememberPassphraseKey: "staticrypt_passphrase",
+            replaceHtmlCallback: null,
+            clearLocalStorageCallback: null,
+        };
+
+        const staticrypt = staticryptInitiator.init(staticryptConfig, templateConfig);
+
+        // Decrypt at once if a remembered password is stored; otherwise show the prompt.
+        window.onload = async function () {
+            const { isSuccessful } = await staticrypt.handleDecryptOnLoad();
+            if (!isSuccessful) {
+                document.getElementById("staticrypt_loading").classList.add("hidden");
+                document.getElementById("staticrypt_content").classList.remove("hidden");
+                document.getElementById("staticrypt-password").focus();
+                if (isRememberEnabled) {
+                    document.getElementById("staticrypt-remember-label").classList.remove("hidden");
+                }
+            }
+        };
+
+        const toggle = document.getElementById("gate-toggle");
+        toggle.addEventListener("click", function () {
+            const input = document.getElementById("staticrypt-password");
+            const show = input.type === "password";
+            input.type = show ? "text" : "password";
+            toggle.textContent = show ? templateToggleAltHide : templateToggleAltShow;
+        });
+
+        document.getElementById("staticrypt-form").addEventListener("submit", async function (e) {
+            e.preventDefault();
+            const password = document.getElementById("staticrypt-password").value,
+                remember = document.getElementById("staticrypt-remember").checked;
+            const { isSuccessful } = await staticrypt.handleDecryptionOfPage(password, remember);
+            if (!isSuccessful) {
+                document.getElementById("gate-error").classList.remove("hidden");
+            }
+        });
+    </script>
+</body>
+</html>

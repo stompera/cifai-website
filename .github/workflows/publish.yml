@@ -21,6 +21,37 @@ jobs:
       - uses: actions/checkout@v4
       - uses: quarto-dev/quarto-actions/setup@v2
       - run: quarto render
+      # Password-protect the SovMoS wiki and dashboard: StatiCrypt encrypts the rendered pages
+      # in place (AES) and wraps them in a password prompt. One password for all pages, stored
+      # in the repository secret SOVMOS_PASSWORD. The fixed salt makes "Remember me" carry over
+      # from one page to the next; it is not secret.
+      - name: Encrypt SovMoS wiki and dashboard
+        working-directory: _site
+        env:
+          STATICRYPT_PASSWORD: ${{ secrets.SOVMOS_PASSWORD }}
+        run: |
+          if [ -z "$STATICRYPT_PASSWORD" ]; then
+            echo "::error::Repository secret SOVMOS_PASSWORD is not set; refusing to publish the SovMoS pages unprotected."
+            exit 1
+          fi
+          npx --yes staticrypt@3 sovmos/wiki sovmos/dashboard -r -d sovmos \
+            --config false --short \
+            --salt c5c3ab5897a1e318d7a72bf5afef99d9 \
+            --remember 30 \
+            -t ../_includes/staticrypt-template.html \
+            --template-title "SovMoS" \
+            --template-instructions "The SovMoS wiki and dashboard are not public yet. Please enter the password." \
+            --template-placeholder "Password" \
+            --template-button "Unlock" \
+            --template-remember "Remember me for 30 days" \
+            --template-error "Wrong password." \
+            --template-toggle-show "Show" \
+            --template-toggle-hide "Hide"
+          # Fail the build if any page was left unencrypted.
+          if grep -rL --include='*.html' staticrypt sovmos/wiki sovmos/dashboard | grep .; then
+            echo "::error::The pages above were not encrypted."
+            exit 1
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
