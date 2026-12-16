@@ -1,6 +1,6 @@
 ---
 title: "Team — CIFAI"
-description: "The faculty at HU Berlin who run CIFAI and its projects, SovMoS and FiLaby."
+description: "The CIFAI core team. CIFAI's projects, SovMoS and FiLaby, are run by students at HU Berlin."
 ---
 
 ::: {#content .team-page}
@@ -8,7 +8,7 @@ description: "The faculty at HU Berlin who run CIFAI and its projects, SovMoS an
 ::: {.cover role="region" aria-label="Team cover"}
 ::: {.wrap .cover-inner}
 ::: cover-grid
-# [Team]{.initials} [**at HU Berlin**.]{.fullname}
+# [Team]{.initials}
 
 ![](assets/images/mobius_CIFAI.png){.sculpture width="1200" height="1039" fig-alt="Möbius strip made of letters, with CIFAI on its front bend"}
 :::
@@ -21,7 +21,7 @@ description: "The faculty at HU Berlin who run CIFAI and its projects, SovMoS an
 
 ::: wrap
 ::: {#introduction .introduction .no-rule aria-label="Team introduction"}
-[CIFAI's projects are run by faculty at HU Berlin. The assessments themselves are the work of students.]{.lead}
+[CIFAI's projects are run by students at HU Berlin, who are taught in two of its courses: Financial Economics for Citizens and Financial Economics for Governance.]{.lead}
 :::
 :::
 
@@ -35,23 +35,44 @@ Founded in 1810, HU Berlin was the prototype of the modern research university, 
 
 <!-- Add "Domain experts." and "Student experts." sections, in the same pattern, once they have members. -->
 
-::: {#faculty .method}
+::: {#core-team .method}
 ::: {.wrap .method-grid}
-## HU faculty.
+## CIFAI core team.
 
 ::: {.reading .people}
 ::: person
+::: who
 ### [Alex Stomper](team/stomper.qmd)
+[HU Berlin]{.affiliation}
+:::
+
 [Workflows]{.role}
 :::
 
 ::: person
+::: who
 ### Paul Dimke
+[HU Berlin]{.affiliation}
+:::
+
 [FiLaby]{.role}
 :::
 
 ::: person
+::: who
+### Paul Hackenberger
+[Lead PO Mobile AI & Product Architecture, Der Tagesspiegel]{.affiliation}
+:::
+
+[SovMoS]{.role}
+:::
+
+::: person
+::: who
 ### Christoph Scheuch
+[HU Berlin]{.affiliation}
+:::
+
 [SovMoS]{.role}
 :::
 :::
