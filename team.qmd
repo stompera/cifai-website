@@ -1,5 +1,5 @@
 ---
-title: "Team — CIFAI"
+title: "Team"
 description: "The CIFAI core team. CIFAI's projects, SovMoS and FiLaby, are run by students at HU Berlin."
 ---
 

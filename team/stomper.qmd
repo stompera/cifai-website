@@ -1,5 +1,5 @@
 ---
-title: "Alex Stomper — CIFAI"
+title: "Alex Stomper"
 description: "Alex Stomper, Professor of Financial Economics at HU Berlin."
 ---
 
@@ -33,7 +33,7 @@ description: "Alex Stomper, Professor of Financial Economics at HU Berlin."
 ::: reading
 Alex received his Habilitation from the University of Vienna in 2007. From 2007 to 2011, he taught at MIT's Sloan School and at the Institute for Advanced Studies in Vienna, from where he co-founded the Vienna Graduate School of Finance. He has held research fellowships at Vanderbilt University's Financial Markets Research Center (2011) and, since 2024, at the Center on the Foundations of Law and Finance at Goethe University Frankfurt.
 
-Contact: via [henrike.mueller(at)hu-berlin.de]{.nowrap}.
+Contact: [alex.stomper at hu-berlin.de]{.nowrap}.
 :::
 :::
 :::

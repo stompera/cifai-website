@@ -1,0 +1,43 @@
+---
+title: "Legal notice"
+description: "Legal notice (Impressum) for cifai.org."
+---
+
+::: {#content .legal-page}
+::: wrap
+
+# Legal notice.
+
+[Impressum according to § 5 DDG and § 18 MStV]{.legal-sub}
+
+::: reading
+## Provider
+
+Humboldt-Universität zu Berlin\
+A corporation under public law (Körperschaft des öffentlichen Rechts)\
+Represented by its President, Prof. Dr. Julia von Blumenthal\
+Unter den Linden 6, 10099 Berlin, Germany
+
+Phone: +49 30 2093-0\
+VAT ID: DE 137176824
+
+## Responsible for content
+
+Responsible for the content of this website, including within the meaning of § 18 (2) MStV:
+
+Alex Stomper\
+Humboldt-Universität zu Berlin\
+Unter den Linden 6, 10099 Berlin, Germany\
+Email: [alex.stomper at hu-berlin.de]{.nowrap}
+
+## Hosting
+
+This website is hosted by GitHub Pages, a service of GitHub, Inc., San Francisco, USA. See the [privacy notice](privacy.qmd).
+
+## Links to other websites
+
+This website links to websites of others. Their operators are responsible for their content.
+:::
+
+:::
+:::

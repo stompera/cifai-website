@@ -107,6 +107,8 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+/* Quarto's own title block repeats the cover heading and would peek out under the fixed navigation */
+#title-block-header { display: none; }
 body, h1, h2, p { margin: 0; }
 body { background: var(--gradient); -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
@@ -174,7 +176,7 @@ h1 { font-weight: 400; }
 .lead { display: block; font-size: clamp(1.65rem, 2.65vw, 2.6rem); font-weight: 400; line-height: 1.2; letter-spacing: -.01em; color: var(--heading); }
 .reading { color: var(--text); font-size: clamp(1.0625rem, 1.35vw, 1.25rem); line-height: 1.57; }
 .reading p + p { margin-top: 1em; }
-.introduction .reading { max-width: 46em; }
+.introduction .reading { max-width: 38em; }
 /* Lists in body text, e.g. the courses on a person's page */
 .reading ul { margin: 0; padding-left: 1.2em; }
 .reading li + li { margin-top: .6em; }
@@ -221,13 +223,16 @@ h1 { font-weight: 400; }
   border: 1px solid var(--rule); border-radius: 2rem; text-decoration: none; font-family: var(--mono-font); font-size: .875rem;
 }
 .read-more:hover { color: #08050d; background: white; border-color: white; }
+/* A button for something not yet published: greyed out, not clickable */
+.back-link.is-disabled, .read-more.is-disabled { opacity: .4; cursor: not-allowed; }
+.back-link.is-disabled:hover, .read-more.is-disabled:hover { color: inherit; background: transparent; }
+.read-more.is-disabled:hover { border-color: var(--rule); }
 
 /* Subpage covers */
 /* A label set under its heading instead of above it */
 .about.about-below { margin: .85rem 0 0; }
 /* "Workflows" is longer than the project acronyms */
 .workflows-page .initials { font-size: clamp(3.9rem, 9vw, 8.5rem); }
-#sovmos .initials, #filaby .initials { font-size: clamp(5.5rem, 12.2vw, 11rem); }
 /* Team list: one row per person, name left, project right */
 .people { display: grid; }
 .person { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .35rem 1.5rem; padding-block: 1.35rem; border-bottom: 1px solid var(--rule); }
@@ -248,6 +253,8 @@ h1 { font-weight: 400; }
   .cover-grid { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 2.5rem 1.25rem; }
   .initials { font-size: clamp(6.6rem, 22.5vw, 10.4rem); }
   .workflows-page .initials { font-size: clamp(3.5rem, 16vw, 7rem); }
+  /* "SovMoS" and "FiLaby" are the widest acronyms: keep them inside the screen on narrow phones */
+  .sovmos-page .initials, .filaby-page .initials { font-size: min(6.6rem, calc((100vw - 2.5rem) / 3.6)); }
   .person-page .fullname { font-size: clamp(2.8rem, 13vw, 4.5rem); }
   .fullname { font-size: clamp(2.25rem, 7.6vw, 3.65rem); }
   .sculpture { width: min(85%, 24rem); max-height: 37svh; margin-left: auto; }
@@ -261,3 +268,17 @@ h1 { font-weight: 400; }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
 }
+
+/* Footer: legal links on every page */
+.site-footer { border-top: 1px solid var(--rule); font-family: var(--mono-font); font-size: .875rem; color: var(--text); }
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .75rem 1.5rem; padding-block: 2rem; }
+.footer-links { display: flex; gap: 1.5rem; }
+.footer-links a { text-decoration: none; padding-block: .5rem; }
+.footer-links a:hover, .footer-links a:focus-visible { text-decoration: underline; text-underline-offset: .35em; }
+/* Plain text pages without a cover: legal notice, privacy, 404 */
+.legal-page > .wrap { padding-top: clamp(8rem, 14vw, 11rem); padding-bottom: clamp(4rem, 9vw, 8rem); }
+.legal-page h1 { font-size: clamp(2.5rem, 3.9vw, 3.5rem); font-weight: 700; line-height: 1.05; letter-spacing: -.025em; }
+.legal-sub { display: block; margin-top: .85rem; font-family: var(--mono-font); font-size: .875rem; color: var(--text); }
+.legal-page .reading { max-width: 38em; margin-top: clamp(2.5rem, 5vw, 4rem); }
+.legal-page .reading h2 { margin: 2.2em 0 .6em; color: var(--heading); font-size: 1.2em; font-weight: 700; }
+.legal-page .reading h2:first-child { margin-top: 0; }

@@ -1,0 +1,41 @@
+---
+title: "Privacy"
+description: "Privacy notice for cifai.org."
+---
+
+::: {#content .legal-page}
+::: wrap
+
+# Privacy.
+
+[Privacy notice according to Art. 13 GDPR]{.legal-sub}
+
+::: reading
+## In short
+
+This website sets no cookies, uses no analytics or tracking, and loads nothing from other servers: its fonts and images are served from this site. The only personal data processed are the technical data that any web server records, and the content of emails you send.
+
+## Controller
+
+Humboldt-Universität zu Berlin, represented by its President\
+Unter den Linden 6, 10099 Berlin, Germany
+
+HU's data protection officer can be reached through [HU's data protection page](https://www.hu-berlin.de/de/datenschutz).
+
+## Hosting and server logs
+
+This website is hosted by GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you visit a page, GitHub's servers record technical data, including your IP address, the time of the request and the page requested, to deliver the website and to keep it secure. CIFAI has no access to these records. GitHub may process these data in the USA. GitHub, Inc. is certified under the EU-U.S. Data Privacy Framework. For details, see [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+The legal basis is Art. 6 (1) (e) GDPR: publishing the results of research and teaching is part of the university's public task.
+
+## Email
+
+If you write to us by email, we use your address and message only to reply. We delete them when the exchange has ended, unless rules on retention require otherwise.
+
+## Your rights
+
+You have the right to access, rectify and erase your personal data, to restrict or object to its processing, and to lodge a complaint with a supervisory authority, such as the Berlin Commissioner for Data Protection and Freedom of Information (Berliner Beauftragte für Datenschutz und Informationsfreiheit).
+:::
+
+:::
+:::

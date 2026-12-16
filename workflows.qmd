@@ -1,5 +1,5 @@
 ---
-title: "Workflows with AI — CIFAI"
+title: "Workflows with AI"
 description: "How CIFAI embeds large language models in workflows of financial analysis, with interference grounded in theory."
 ---
 
@@ -14,7 +14,11 @@ description: "How CIFAI embeds large language models in workflows of financial a
 :::
 
 ::: cover-foot
+::: cover-actions
+[SovMoS](sovmos/index.qmd){.back-link}
+[FiLaby](filaby.qmd){.back-link}
 [Back to home](index.qmd){.back-link}
+:::
 :::
 :::
 :::
@@ -29,7 +33,7 @@ description: "How CIFAI embeds large language models in workflows of financial a
 [Ian Hacking, *Representing and Intervening* (1983)]{.quote-by}
 :::
 
-[CIFAI adopts the same stance toward generative AI: rather than just reading its answers, it varies what goes in and checks what comes out. Its objects of study are countries and companies; its instrument is the large language model (LLM).]{.lead .after-quote}
+[CIFAI adopts the same stance toward generative AI. Its objects of study are countries and companies; its instrument is the large language model (LLM).]{.lead .after-quote}
 :::
 :::
 
@@ -62,11 +66,19 @@ For the LLM, this changes the task. Asked for the result of an analysis, it give
 ## The students' work.
 
 ::: reading
-Before turning to projects on countries and companies, CIFAI's student teams learn the theory behind the models on their own, without LLMs. This builds the skill the workflow needs.
+Before turning to projects on countries and companies, CIFAI's student teams are taught the economic theory and models behind the projects. This happens in a setting where the students cannot use LLMs. They thus acquire the skills the workflows need.
 
 In the projects, they interfere. With the model: sensitivity analysis shows which parameters the answer depends on, and where checking effort must go. With the object of study: parameters are weighed against curated sources, and teams present their results to representatives of the countries and companies analyzed, asking for comments.
+:::
+:::
+:::
 
-[Learn more about SovMoS](sovmos/index.qmd){.read-more} [Learn more about FiLaby](filaby.qmd){.read-more}
+::: {#get-in-touch .method}
+::: {.wrap .method-grid}
+## Get in touch.
+
+::: reading
+Tying AI workflows to economic models is new ground. If you are working on it too, in research, teaching or practice, [Alex Stomper](team/stomper.qmd) welcomes an exchange of ideas: [alex.stomper at hu-berlin.de]{.nowrap}.
 :::
 :::
 :::
