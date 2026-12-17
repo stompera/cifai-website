@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>SovMoS Dashboard – Sovereign Margins of Safety</title>
     <meta name="theme-color" content="#0a0a0a">
-    <!-- The CIFAI website's stylesheet: PT Serif, the dark gradient and the header.
+    <!-- The CIFAI website's stylesheet: Space Grotesk, the dark gradient and the header.
          Paths hold once the page is published as <website>/sovmos/dashboard/index.html. -->
-    <link rel="preload" href="../../assets/fonts/PTSerif-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../../styles.css">
     <style>
         /* Dark only, in the colours of the CIFAI website (styles.css) */
@@ -27,19 +27,12 @@
             --distressed: #f0656a;
             --shadow: none;
             --radius: 14px;
-            --mono: "PT Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
             color-scheme: dark;
         }
 
         * {
             box-sizing: border-box
-        }
-
-        /* Form controls do not inherit the page font by default */
-        button,
-        input,
-        select {
-            font-family: inherit
         }
 
         html,
@@ -51,7 +44,7 @@
             min-height: 100vh;
             background: var(--gradient, var(--bg)) fixed;
             color: var(--ink);
-            font-family: "PT Serif", Georgia, serif;
+            font-family: "Space Grotesk", Arial, sans-serif;
             font-size: 14px;
             line-height: 1.45;
             -webkit-font-smoothing: antialiased
@@ -320,75 +313,6 @@
             min-width: 0
         }
 
-        .hero {
-            padding: 18px 20px;
-            display: flex;
-            gap: 18px;
-            align-items: center;
-            flex-wrap: wrap
-        }
-
-        .badge {
-            --c: var(--muted);
-            color: #fff;
-            background: var(--c);
-            font-weight: 800;
-            font-size: 34px;
-            padding: 8px 20px;
-            border-radius: 12px;
-            letter-spacing: 1px;
-            min-width: 96px;
-            text-align: center;
-            box-shadow: 0 6px 16px color-mix(in srgb, var(--c) 40%, transparent)
-        }
-
-        .hero .rtitle {
-            font-size: 18px;
-            font-weight: 700
-        }
-
-        .hero .rdesc {
-            color: var(--muted);
-            font-size: 13px;
-            margin-top: 2px
-        }
-
-        .chips {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-            margin-left: auto
-        }
-
-        .stat {
-            background: var(--panel-2);
-            border: 1px solid var(--line-2);
-            border-radius: 10px;
-            padding: 7px 12px;
-            min-width: 96px
-        }
-
-        .stat .k {
-            font-size: 10.5px;
-            text-transform: uppercase;
-            letter-spacing: .03em;
-            color: var(--muted)
-        }
-
-        .stat .v {
-            font-size: 16px;
-            font-weight: 700;
-            font-variant-numeric: tabular-nums
-        }
-
-        .hero.bad {
-            border: 1px solid color-mix(in srgb, var(--distressed) 35%, transparent)
-        }
-
-        .hero .warnicon {
-            font-size: 30px
-        }
-
         .chart {
             padding: 14px 16px 10px
         }
@@ -551,14 +475,6 @@
             transform: translate(-50%, -130%)
         }
 
-        .handle {
-            cursor: grab;
-            fill: var(--accent)
-        }
-
-        .handle:active {
-            cursor: grabbing
-        }
     </style>
     <style>
         .selrow.three {
@@ -630,15 +546,16 @@
 
         .dash-head h1 {
             font-size: clamp(2.6rem, 5vw, 4.5rem);
-            font-weight: 700;
-            line-height: 1.05;
-            letter-spacing: -.02em
+            font-weight: 600;
+            line-height: 1.04;
+            letter-spacing: -.06em
         }
 
         .dash-head p {
             margin-top: 1rem;
-            font-family: var(--mono-font, monospace);
             font-size: .875rem;
+            font-weight: 500;
+            letter-spacing: .025em;
             color: var(--text, var(--muted))
         }
 
@@ -698,28 +615,17 @@
         </aside>
 
         <main class="content">
-            <section class="card hero" id="hero"></section>
-            <section class="card chart" id="fundingCard">
-                <h3>Funding curve, band edges &amp; gross financing need</h3>
-                <p class="sub">Total proceeds &xi;(d) against the total face value issued; the shaded strip is the
-                    fragile band [n<sub>L</sub>, n<sub>U</sub>]. Drag the dashed <b>need</b> line to change
-                    n<sub>t</sub> (through debt due).</p>
-                <svg id="svgFunding" viewBox="0 0 760 360" preserveAspectRatio="xMidYMid meet"></svg>
+            <section class="card chart" id="distCard">
+                <h3>Two distances: the market's and the budget's</h3>
+                <p class="sub">The country's refinancing need n<sub>t</sub> at today's price of risk &theta;<sub>t</sub>,
+                    against the fragile band between the edges n<sub>L</sub>(&theta;) and n<sub>U</sub>(&theta;); both
+                    edges fall as &theta; rises (risk-off to the right).
+                    <b style="color:#6cb6ff">Blue</b>: the move in the price of risk that changes the regime (margin of
+                    safety, or distance to recovery), in units of &theta;.
+                    <b style="color:#c7a6ff">Violet</b>: the distance to the lower edge at today's &theta;<sub>t</sub>
+                    (headroom, or excess), in points of GDP.</p>
+                <svg id="svgDist" viewBox="0 0 760 400" preserveAspectRatio="xMidYMid meet"></svg>
             </section>
-            <div class="two">
-                <section class="card chart" id="bandCard">
-                    <h3>Need against the band</h3>
-                    <p class="sub">Where n<sub>t</sub> sits across safe / fragile / constrained at today's price of
-                        risk. Drag the marker.</p>
-                    <svg id="svgBand" viewBox="0 0 380 150" preserveAspectRatio="xMidYMid meet"></svg>
-                </section>
-                <section class="card chart" id="exitCard">
-                    <h3>Critical prices of risk</h3>
-                    <p class="sub">The current &theta;<sub>t</sub> against the exits &theta;<sub>S</sub> and
-                        &theta;<sub>C</sub>. Drag &theta;<sub>t</sub>.</p>
-                    <svg id="svgExit" viewBox="0 0 380 150" preserveAspectRatio="xMidYMid meet"></svg>
-                </section>
-            </div>
             <section class="card metrics">
                 <div class="mgrid" id="metrics"></div>
             </section>
@@ -1320,8 +1226,8 @@ const SOVMOS_DATA = {"fields":["entity_id","mu_r","pi_d","sigma","s_t","def","du
                 var p = readParams(), r;
                 try { r = E.estimate(p); } catch (e) { r = { computable: false, missing: [], reason: "parameters out of the valid range" }; }
                 LAST = { r: r, p: p };
-                renderReadonly(p); renderWarnings(); renderHero(r, p); renderMetrics(r, p);
-                renderFunding(r, p); renderBand(r); renderExit(r, p);
+                renderReadonly(p); renderWarnings(); renderMetrics(r, p);
+                renderDistances(r, p);
             }
 
             function setRO(id, v) {
@@ -1351,45 +1257,6 @@ const SOVMOS_DATA = {"fields":["entity_id","mu_r","pi_d","sigma","s_t","def","du
                     w.textContent = msg; w.style.display = msg ? "" : "none";
                 });
             }
-
-            // Hero -----------------------------------------------------------------
-            var REGIME_TEXT = {
-                safe: "Below the band: only the good equilibrium exists.",
-                fragile: "Inside the band: a good and a bad equilibrium coexist.",
-                constrained: "Above the band: only the bad equilibrium exists."
-            };
-            function renderHero(r, p) {
-                var h = $("hero");
-                if (!r.computable) {
-                    h.className = "card hero bad";
-                    var msg = r.missing && r.missing.length
-                        ? "missing input(s): " + r.missing.map(function (id) { return id === "n" ? LABELS.n + " (debt due, growth or deficit)" : (LABELS[id] || id); }).join(", ")
-                        : (r.reason || "inputs incomplete");
-                    h.innerHTML = '<div class="warnicon">⚠️</div><div><div class="rtitle">Regime not computable</div>' +
-                        '<div class="rdesc">' + msg + ".</div></div>";
-                    return;
-                }
-                h.className = "card hero";
-                var c = COL[r.regime], branch = "";
-                if (r.regime === "fragile") {
-                    branch = r.branch_used === r.branch
-                        ? " · " + r.branch + " equilibrium" + (fin(p.spread) ? " (by the observed spread)" : " (no observed spread)")
-                        : " · good equilibrium (selected by the backstop)";
-                }
-                var marginLabel = r.margin_kind === "safety" ? "Margin of safety" : "Distance to recovery";
-                var gapLabel = r.regime === "safe" ? "Headroom" : "Excess";
-                h.innerHTML =
-                    '<div class="badge" style="--c:' + c + '">' + r.regime.charAt(0).toUpperCase() + '</div>' +
-                    '<div><div class="rtitle" style="color:' + c + '">' + r.regime.charAt(0).toUpperCase() + r.regime.slice(1) + branch + '</div>' +
-                    '<div class="rdesc">' + REGIME_TEXT[r.regime] + '</div></div>' +
-                    '<div class="chips">' +
-                    chip("Need n<sub>t</sub>", pct(r.n)) +
-                    chip(marginLabel, num(r.margin, 2)) +
-                    chip(gapLabel, num(100 * Math.abs(r.gap), 1) + " pts") +
-                    chip("Exposure 12m", fin(r.exposure_h[12]) ? pct(r.exposure_h[12], 1) : "n/a") +
-                    '</div>';
-            }
-            function chip(k, v) { return '<div class="stat"><div class="k">' + k + '</div><div class="v">' + v + '</div></div>'; }
 
             // Metrics ---------------------------------------------------------------
             function thetaTxt(x) {
@@ -1442,120 +1309,144 @@ const SOVMOS_DATA = {"fields":["entity_id","mu_r","pi_d","sigma","s_t","def","du
 
             // SVG helpers ----------------------------------------------------------
             function svgLine(x1, y1, x2, y2, cls, extra) { return '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" class="' + (cls || "") + '" ' + (extra || "") + '/>'; }
-            function svgText(x, y, t, cls, extra) { return '<text x="' + x + '" y="' + y + '" class="' + (cls || "") + '" ' + (extra || "") + '>' + t + '</text>'; }
+            function svgText(x, y, t, cls, extra) { return '<text x="' + x + '" y="' + y + '" class="' + (cls || "") + '" ' + (extra || "") + '>' + mathify(t) + '</text>'; }
+            // Math in SVG labels: italic symbols, and x_y written as a lowered, smaller subscript
+            function mathify(t) {
+                return String(t).replace(/([A-Za-zθ])_([A-Za-z0-9∞]+)|θ/g, function (m, base, sub) {
+                    if (!base) return '<tspan font-style="italic">θ</tspan>';
+                    return '<tspan font-style="italic">' + base + '</tspan>' +
+                        '<tspan dy="0.32em" font-size="0.75em"' + (sub === "∞" ? "" : ' font-style="italic"') + '>' + sub + '</tspan>' +
+                        '<tspan dy="-0.32em">\u200b</tspan>';
+                });
+            }
             function placeholder(svg, msg) {
                 var vb = svg.viewBox.baseVal;
                 svg.innerHTML = svgText(vb.width / 2, vb.height / 2, msg, "clabel", 'text-anchor="middle"');
             }
-            var G = { drag: null };
-            function xiAt(d, r, p) { return E.xi(d, p.s_bar, r.b_m, p.mu, p.theta, p.sigma, p.rf, p.h, p.k, p.w); }
+            var G = {};
+            var MKT = "#6cb6ff", BUD = "#c7a6ff";
 
-            // Funding curve --------------------------------------------------------
-            function renderFunding(r, p) {
-                var svg = $("svgFunding");
-                if (!r.computable) { placeholder(svg, "Regime not computable"); return; }
-                var W = 760, H = 360, mL = 58, mR = 22, mT = 16, mB = 40;
+            // Two distances ---------------------------------------------------------
+            function renderDistances(r, p) {
+                var svg = $("svgDist");
+                G.dist = null;
+                if (!r.computable) {
+                    var msg = r.missing && r.missing.length
+                        ? "missing input(s): " + r.missing.map(function (id) { return id === "n" ? LABELS.n + " (debt due, growth or deficit)" : (LABELS[id] || id); }).join(", ")
+                        : (r.reason || "inputs incomplete");
+                    placeholder(svg, "Regime not computable: " + msg);
+                    return;
+                }
+                var W = 760, H = 400, mL = 52, mR = 78, mT = 30, mB = 46;
                 var x0 = mL, x1 = W - mR, y0 = H - mB, y1 = mT;
-                var lo = r.dip ? r.d_u : r.d_star, hi = r.dip ? r.d_l : r.d_star;
-                var dA = Math.max(p.k + 1e-4, lo * 0.35), dB = Math.max(hi * 1.55, r.d_t * 1.1, dA * 2);
-                var N = 180, xs = [], ys = [], i, d;
-                for (i = 0; i <= N; i++) { d = dA + (dB - dA) * i / N; xs.push(d); ys.push(xiAt(d, r, p)); }
-                var yvals = ys.concat([r.n, r.n_l, r.n_u].filter(fin));
-                var yMin = Math.min.apply(null, yvals), yMax = Math.max.apply(null, yvals);
-                var pad = (yMax - yMin) * 0.08 || 0.01; yMin -= pad; yMax += pad;
-                var sx = function (v) { return x0 + (v - dA) / (dB - dA) * (x1 - x0); };
-                var sy = function (v) { return y0 - (v - yMin) / (yMax - yMin) * (y0 - y1); };
-                var s = "", kx, ky, tv;
-                for (kx = 0; kx <= 4; kx++) {
-                    tv = dA + (dB - dA) * kx / 4; var px = sx(tv);
-                    s += svgLine(px, y1, px, y0, "gridline"); s += svgText(px, y0 + 14, (tv * 100).toFixed(0) + "%", "tick", 'text-anchor="middle"');
+                // Fixed theta axis, as in the Session 6 figure; widened only if theta_t lies outside it
+                var tA = Math.min(-0.4, Math.floor(r.theta * 5 - 1) / 5), tB = Math.max(2.0, Math.ceil(r.theta * 5 + 1) / 5);
+                var band = function (t) { try { return E.bandAtTheta(t, p, r.z_m); } catch (e) { return { nL: NaN, nU: NaN }; } };
+                var N = 120, ts = [], lo = [], up = [], i, t, b;
+                for (i = 0; i <= N; i++) {
+                    t = tA + (tB - tA) * i / N; b = band(t);
+                    if (isNaN(b.nL) || isNaN(b.nU)) continue;
+                    ts.push(t); lo.push(b.nL); up.push(b.nU);
                 }
-                for (ky = 0; ky <= 4; ky++) {
-                    tv = yMin + (yMax - yMin) * ky / 4; var py = sy(tv);
-                    s += svgLine(x0, py, x1, py, "gridline"); s += svgText(x0 - 6, py + 3, (tv * 100).toFixed(0) + "%", "tick", 'text-anchor="end"');
+                if (ts.length < 2) { placeholder(svg, "Band edges not computable"); return; }
+                var nLnow = r.dip ? r.n_l : r.n_star, nUnow = r.dip ? r.n_u : r.n_star;
+                var ref = Math.max(r.n, fin(nUnow) && isFinite(nUnow) ? nUnow : 0, fin(nLnow) && isFinite(nLnow) ? nLnow : 0, 0.05);
+                var top = Math.max(r.n, ref);
+                up.concat(lo).forEach(function (v) { if (isFinite(v)) top = Math.max(top, Math.min(v, 2 * ref)); });
+                var step = top > 0.5 ? 0.1 : 0.05;
+                var yMax = Math.ceil(top * 1.08 / step) * step, yMin = 0;
+                var sx = function (v) { return x0 + (v - tA) / (tB - tA) * (x1 - x0); };
+                var sy = function (v) { return y0 - (Math.min(v, yMax * 1.5) - yMin) / (yMax - yMin) * (y0 - y1); };
+                var s = '<defs><clipPath id="distClip"><rect x="' + x0 + '" y="' + y1 + '" width="' + (x1 - x0) + '" height="' + (y0 - y1) + '"/></clipPath>';
+                [["ahM", MKT], ["ahB", BUD]].forEach(function (m) {
+                    s += '<marker id="' + m[0] + '" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="' + m[1] + '"/></marker>';
+                });
+                s += '</defs>';
+                // grid
+                var kx, ky, tv, px, py;
+                for (tv = Math.ceil(tA / 0.4 - 1e-9) * 0.4; tv <= tB + 1e-9; tv += 0.4) {
+                    px = sx(tv);
+                    s += svgLine(px, y1, px, y0, "gridline") + svgText(px, y0 + 15, num(Math.abs(tv) < 1e-9 ? 0 : tv, 1), "tick", 'text-anchor="middle"');
                 }
-                if (r.dip) {
-                    var yb = sy(r.n_u), yt = sy(r.n_l);
-                    s += '<rect x="' + x0 + '" y="' + Math.min(yb, yt) + '" width="' + (x1 - x0) + '" height="' + Math.abs(yt - yb) + '" fill="' + COL.fragile + '" opacity="0.12"/>';
+                for (tv = 0; tv <= yMax + 1e-9; tv += step) {
+                    py = sy(tv);
+                    s += svgLine(x0, py, x1, py, "gridline") + svgText(x0 - 6, py + 3, (tv * 100).toFixed(0) + "%", "tick", 'text-anchor="end"');
                 }
-                var pathD = "M"; for (i = 0; i <= N; i++) { pathD += (i ? "L" : "") + sx(xs[i]).toFixed(2) + " " + sy(ys[i]).toFixed(2); }
-                s += '<path d="' + pathD + '" fill="none" stroke="' + COL[r.regime] + '" stroke-width="2.6"/>';
-                if (r.dip) {
-                    s += '<circle cx="' + sx(r.d_u) + '" cy="' + sy(r.n_u) + '" r="4.5" fill="var(--panel)" stroke="' + COL[r.regime] + '" stroke-width="2"/>';
-                    s += '<circle cx="' + sx(r.d_l) + '" cy="' + sy(r.n_l) + '" r="4.5" fill="var(--panel)" stroke="' + COL[r.regime] + '" stroke-width="2"/>';
-                    s += svgText(sx(r.d_u), sy(r.n_u) - 9, "n_U", "clabel", 'text-anchor="middle"');
-                    s += svgText(sx(r.d_l), sy(r.n_l) + 16, "n_L", "clabel", 'text-anchor="middle"');
+                // regions: safe below n_L, fragile between the edges, constrained above n_U
+                var pts = function (arr) { return arr.map(function (v, j) { return sx(ts[j]).toFixed(1) + " " + sy(v).toFixed(1); }); };
+                var pl = pts(lo), pu = pts(up), last = ts.length - 1;
+                var yTop = sy(yMax * 1.5), yBot = sy(yMin);
+                var g = '<g clip-path="url(#distClip)">';
+                g += '<path d="M' + sx(ts[0]) + ' ' + yBot + 'L' + pl.join("L") + 'L' + sx(ts[last]) + ' ' + yBot + 'Z" fill="' + COL.safe + '" opacity="0.10"/>';
+                g += '<path d="M' + pl.join("L") + 'L' + pu.slice().reverse().join("L") + 'Z" fill="' + COL.fragile + '" opacity="0.26"/>';
+                g += '<path d="M' + sx(ts[0]) + ' ' + yTop + 'L' + pu.join("L") + 'L' + sx(ts[last]) + ' ' + yTop + 'Z" fill="' + COL.constrained + '" opacity="0.10"/>';
+                g += '<path d="M' + pu.join("L") + '" fill="none" stroke="var(--ink)" stroke-width="2.2"/>';
+                g += '<path d="M' + pl.join("L") + '" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-dasharray="7 5"/>';
+                g += '</g>';
+                s += g;
+                // direct labels at the right end
+                var yu = sy(up[last]), yl = sy(lo[last]);
+                if (yl - yu < 13) { var mid = (yu + yl) / 2; yu = mid - 6.5; yl = mid + 6.5; }
+                s += svgText(x1 + 6, yu + 4, "n_U(θ)", "clabel");
+                s += svgText(x1 + 6, yl + 4, "n_L(θ)", "clabel");
+                s += svgText(x0 + 6, y1 + 13, "constrained", "clabel", 'fill="' + COL.constrained + '"');
+                s += svgText(x0 + 6, y0 - 7, "safe", "clabel", 'fill="' + COL.safe + '"');
+                // theta_inf and today's theta_t
+                if (fin(p.theta_inf) && p.theta_inf >= tA && p.theta_inf <= tB) {
+                    var xinf = sx(p.theta_inf);
+                    s += svgLine(xinf, y1, xinf, y0, "", 'stroke="var(--muted)" stroke-dasharray="2 4" opacity="0.6"');
+                    s += svgText(xinf + 4, y0 - 7, "θ_∞", "clabel");
                 }
-                if (fin(r.d_t) && r.d_t >= dA && r.d_t <= dB) {
-                    s += '<circle cx="' + sx(r.d_t) + '" cy="' + sy(r.n) + '" r="4" fill="' + COL[r.regime] + '"/>';
+                var xt = sx(r.theta), yn = sy(r.n);
+                s += svgLine(xt, y1 - 8, xt, y0, "", 'stroke="var(--muted)" stroke-dasharray="1 3"');
+                s += svgText(xt + 5, y1 - 12, "today: θ_t = " + num(r.theta, 2), "clabel");
+                // critical prices on the need line
+                var crit = [["θ_S", r.theta_S], ["θ_C", r.theta_C]];
+                crit.forEach(function (c) {
+                    if (!isFinite(c[1]) || c[1] < tA || c[1] > tB) return;
+                    var xc = sx(c[1]);
+                    s += svgLine(Math.min(xt, xc), yn, Math.max(xt, xc), yn, "", 'stroke="var(--muted)" stroke-dasharray="1 3"');
+                    s += '<circle cx="' + xc + '" cy="' + yn + '" r="4" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/>';
+                    s += svgText(xc, yn - 9, c[0] + " = " + num(c[1], 2), "clabel", 'text-anchor="middle" fill="var(--ink)"');
+                });
+                // market distance (horizontal, units of theta)
+                var target = r.regime === "safe" ? r.theta_S : r.theta_C;
+                var tgt = Math.max(tA, Math.min(tB, target)), clipped = !(target >= tA && target <= tB);
+                var xg = sx(tgt), dir = xg >= xt ? 1 : -1;
+                var mLab = (r.margin_kind === "safety" ? "margin of safety " : "distance to recovery ") + num(r.margin, 2);
+                if (Math.abs(xg - xt) > 10) {
+                    s += '<line x1="' + (xt + dir * 7) + '" y1="' + yn + '" x2="' + (xg - dir * 5) + '" y2="' + yn + '" stroke="' + MKT + '" stroke-width="2.2"' + (clipped ? ' stroke-dasharray="6 3"' : '') + ' marker-end="url(#ahM)"/>';
                 }
-                var ny = sy(r.n);
-                s += svgLine(x0, ny, x1, ny, "", "stroke=\"var(--muted)\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"");
-                s += svgText(x0 + 4, ny - 5, "need n = " + pct(r.n), "clabel");
-                s += '<circle class="handle" cx="' + (x1 - 2) + '" cy="' + ny + '" r="7"/>';
+                var w2 = mLab.length * 3.1, mx = (xt + xg) / 2;
+                if (dir < 0) mx = Math.min(mx, xt - 12 - w2);
+                mx = Math.max(x0 + w2 + 2, Math.min(x1 - w2 - 2, mx));
+                if (clipped) {
+                    var cName = r.regime === "safe" ? "θ_S " : "θ_C ";
+                    s += svgText(dir < 0 ? x0 + 4 : x1 - 4, yn + (dir < 0 ? 17 : -9), cName + "= " + num(target, 2) + " off the axis", "clabel", 'text-anchor="' + (dir < 0 ? "start" : "end") + '" fill="' + MKT + '"');
+                }
+                s += svgText(mx, dir < 0 ? yn - 9 : yn + 17, mLab, "clabel", 'text-anchor="middle" fill="' + MKT + '" font-weight="600"');
+                // budget distance (vertical, points of GDP, to the lower edge at theta_t)
+                if (fin(nLnow) && isFinite(nLnow)) {
+                    var yl0 = sy(nLnow), bdir = yl0 >= yn ? 1 : -1;
+                    var bLab = (r.regime === "safe" ? "headroom " : "excess ") + num(100 * Math.abs(r.gap), 1) + " pts";
+                    if (Math.abs(yl0 - yn) > 10) {
+                        s += '<line x1="' + xt + '" y1="' + (yn + bdir * 7) + '" x2="' + xt + '" y2="' + (yl0 - bdir * 3) + '" stroke="' + BUD + '" stroke-width="2.2" marker-end="url(#ahB)"/>';
+                    }
+                    s += '<circle cx="' + xt + '" cy="' + yl0 + '" r="3" fill="' + BUD + '"/>';
+                    var left = dir > 0, bx = xt + (left ? -8 : 8);
+                    s += svgText(bx, (yn + yl0) / 2 + 4, bLab, "clabel", 'text-anchor="' + (left ? "end" : "start") + '" fill="' + BUD + '" font-weight="600"');
+                }
+                // the country
+                s += '<circle cx="' + xt + '" cy="' + yn + '" r="6.5" fill="' + COL[r.regime] + '" stroke="var(--ink)" stroke-width="1.5"/>';
+                var nUp = !(fin(nLnow) && isFinite(nLnow) && nLnow < r.n);
+                s += svgText(xt + (dir > 0 ? -10 : 10), nUp ? yn + 17 : yn - 9, "n_t = " + pct(r.n), "clabel", 'text-anchor="' + (dir > 0 ? "end" : "start") + '" fill="var(--ink)" font-weight="700"');
+                // axes
                 s += svgLine(x0, y0, x1, y0, "axis") + svgLine(x0, y1, x0, y0, "axis");
-                s += svgText((x0 + x1) / 2, H - 4, "total face value issued d  (% of GDP)", "clabel", 'text-anchor="middle"');
+                s += svgText((x0 + x1) / 2, H - 6, "price of risk θ  (risk-off to the right)", "clabel", 'text-anchor="middle"');
+                s += svgText(14, (y0 + y1) / 2, "refinancing need (% of GDP)", "clabel", 'text-anchor="middle" transform="rotate(-90 14 ' + (y0 + y1) / 2 + ')"');
                 svg.innerHTML = s;
-                G.funding = { svg: svg, W: W, H: H, x0: x0, x1: x1, y0: y0, y1: y1, dA: dA, dB: dB, yMin: yMin, yMax: yMax, r: r, p: p };
-                hookHover(svg, "funding"); hookDrag(svg, "funding", "need", "y");
-            }
-
-            // Band strip -------------------------------------------------------------
-            function renderBand(r) {
-                var svg = $("svgBand");
-                if (!r.computable) { placeholder(svg, "—"); return; }
-                var W = 380, H = 150, x0 = 14, x1 = W - 14, yb = 58, yt = 96, ymid = (yb + yt) / 2;
-                var nl = r.dip ? r.n_l : r.n_star, nu = r.dip ? r.n_u : r.n_star;
-                var hi = Math.max(nu, r.n, nl, 0.01) * 1.25;
-                var sx = function (v) { return x0 + Math.max(0, Math.min(1, v / hi)) * (x1 - x0); };
-                var s = "", xnl = sx(nl), xnu = sx(nu);
-                s += '<rect x="' + x0 + '" y="' + yb + '" width="' + (xnl - x0) + '" height="' + (yt - yb) + '" fill="' + COL.safe + '" opacity="0.28"/>';
-                s += '<rect x="' + xnl + '" y="' + yb + '" width="' + (xnu - xnl) + '" height="' + (yt - yb) + '" fill="' + COL.fragile + '" opacity="0.34"/>';
-                s += '<rect x="' + xnu + '" y="' + yb + '" width="' + (x1 - xnu) + '" height="' + (yt - yb) + '" fill="' + COL.constrained + '" opacity="0.28"/>';
-                s += svgText((x0 + xnl) / 2, yb - 6, "safe", "clabel", 'text-anchor="middle" fill="' + COL.safe + '"');
-                if (xnu - xnl > 30) s += svgText((xnl + xnu) / 2, yb - 6, "fragile", "clabel", 'text-anchor="middle" fill="' + COL.fragile + '"');
-                s += svgText((xnu + x1) / 2, yb - 6, "constrained", "clabel", 'text-anchor="middle" fill="' + COL.constrained + '"');
-                s += svgLine(xnl, yb, xnl, yt, "", "stroke=\"var(--muted)\""); s += svgText(xnl - 2, yt + 13, "n_L " + pct(nl), "tick", 'text-anchor="end"');
-                s += svgLine(xnu, yb, xnu, yt, "", "stroke=\"var(--muted)\""); s += svgText(xnu + 2, yt + 13, "n_U " + pct(nu), "tick", 'text-anchor="start"');
-                var xn = sx(r.n);
-                s += svgText(xn, yb - 22, "n = " + pct(r.n), "clabel", 'text-anchor="middle" font-weight="700" fill="var(--ink)"');
-                s += '<circle class="handle" cx="' + xn + '" cy="' + ymid + '" r="8" fill="' + COL[r.regime] + '" stroke="var(--panel)" stroke-width="2"/>';
-                for (var kx = 0; kx <= 4; kx++) { var tv = hi * kx / 4; s += svgText(sx(tv), H - 6, (tv * 100).toFixed(0) + "%", "tick", 'text-anchor="middle"'); }
-                svg.innerHTML = s;
-                G.band = { svg: svg, W: W, H: H, x0: x0, x1: x1, hi: hi, r: r };
-                hookHover(svg, "band"); hookDrag(svg, "band", "need", "x");
-            }
-
-            // Exit strip -------------------------------------------------------------
-            function renderExit(r, p) {
-                var svg = $("svgExit");
-                if (!r.computable) { placeholder(svg, "—"); return; }
-                if (!isFinite(r.theta_C) && !isFinite(r.theta_S)) {
-                    placeholder(svg, r.theta_C === Infinity ? "No price of risk reaches the exits: captive creditors cover the need" : "Exits outside the search range");
-                    G.exit = null; return;
-                }
-                var W = 380, H = 150, x0 = 14, x1 = W - 14, yb = 58, yt = 96, ymid = (yb + yt) / 2;
-                var vals = [r.theta_S, r.theta_C, r.theta, p.theta_inf].filter(function (v) { return isFinite(v); });
-                var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals), pad = 0.15 * (hi - lo + 0.2);
-                lo -= pad; hi += pad;
-                var sx = function (v) { return x0 + (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * (x1 - x0); };
-                var s = "", xs = sx(r.theta_S), xc = sx(r.theta_C);
-                s += '<rect x="' + x0 + '" y="' + yb + '" width="' + Math.max(0, xs - x0) + '" height="' + (yt - yb) + '" fill="' + COL.safe + '" opacity="0.22"/>';
-                s += '<rect x="' + xs + '" y="' + yb + '" width="' + Math.max(0, xc - xs) + '" height="' + (yt - yb) + '" fill="' + COL.fragile + '" opacity="0.30"/>';
-                s += '<rect x="' + xc + '" y="' + yb + '" width="' + Math.max(0, x1 - xc) + '" height="' + (yt - yb) + '" fill="' + COL.constrained + '" opacity="0.22"/>';
-                s += svgLine(xs, yb, xs, yt, "", "stroke=\"var(--muted)\"") + svgLine(xc, yb, xc, yt, "", "stroke=\"var(--muted)\"");
-                s += svgText(xs - 2, yt + 13, "θ_S " + thetaTxt(r.theta_S), "tick", 'text-anchor="end"');
-                s += svgText(xc + 2, yt + 13, "θ_C " + thetaTxt(r.theta_C), "tick", 'text-anchor="start"');
-                var xi = sx(p.theta_inf);
-                s += svgLine(xi, yb - 14, xi, yt + 4, "", "stroke=\"var(--muted)\" stroke-dasharray=\"3 3\"");
-                s += svgText(xi, yb - 18, "θ_∞", "clabel", 'text-anchor="middle"');
-                var xt = sx(r.theta);
-                s += svgText(xt, yb - 32, "θ_t = " + num(r.theta, 2), "clabel", 'text-anchor="middle" font-weight="700" fill="var(--ink)"');
-                s += '<circle class="handle" cx="' + xt + '" cy="' + ymid + '" r="8" fill="' + COL[r.regime] + '" stroke="var(--panel)" stroke-width="2"/>';
-                for (var kx = 0; kx <= 4; kx++) { var tv = lo + (hi - lo) * kx / 4; s += svgText(x0 + (x1 - x0) * kx / 4, H - 6, num(tv, 1), "tick", 'text-anchor="middle"'); }
-                svg.innerHTML = s;
-                G.exit = { svg: svg, W: W, H: H, x0: x0, x1: x1, lo: lo, hi: hi, r: r };
-                hookHover(svg, "exit"); hookDrag(svg, "exit", "theta", "x");
+                G.dist = { svg: svg, W: W, H: H, x0: x0, x1: x1, tA: tA, tB: tB, band: band };
+                hookHover(svg, "dist");
             }
 
             // Pointer -> viewBox coordinate ---------------------------------------
@@ -1566,49 +1457,14 @@ const SOVMOS_DATA = {"fields":["entity_id","mu_r","pi_d","sigma","s_t","def","du
             function hookHover(svg, which) {
                 svg.onmousemove = function (ev) {
                     var t = $("tip"), gg = G[which]; if (!gg) return;
-                    var c = vbCoord(svg, ev, gg.W, gg.H), msg = "";
+                    var c = vbCoord(svg, ev, gg.W, gg.H);
                     if (c.x < gg.x0 || c.x > gg.x1) { t.style.opacity = 0; return; }
-                    var f = (c.x - gg.x0) / (gg.x1 - gg.x0);
-                    if (which === "funding") {
-                        var d = gg.dA + f * (gg.dB - gg.dA);
-                        msg = "d " + pct(d) + "  ·  ξ " + pct(xiAt(d, gg.r, gg.p));
-                    } else if (which === "band") {
-                        var rr = gg.r;
-                        msg = "need " + pct(f * gg.hi) + "  ·  band " + pct(rr.dip ? rr.n_l : rr.n_star) + "–" + pct(rr.dip ? rr.n_u : rr.n_star);
-                    } else {
-                        msg = "θ " + num(gg.lo + f * (gg.hi - gg.lo), 2) + "  ·  [θ_S " + thetaTxt(gg.r.theta_S) + ", θ_C " + thetaTxt(gg.r.theta_C) + "]";
-                    }
-                    t.textContent = msg; t.style.left = ev.clientX + "px"; t.style.top = ev.clientY + "px"; t.style.opacity = 1;
+                    var th = gg.tA + (c.x - gg.x0) / (gg.x1 - gg.x0) * (gg.tB - gg.tA), bb = gg.band(th);
+                    t.innerHTML = "<i>θ</i> " + num(th, 2) + "  ·  <i>n</i><sub><i>L</i></sub> " + pct(bb.nL) + "  ·  <i>n</i><sub><i>U</i></sub> " + pct(bb.nU);
+                    t.style.left = ev.clientX + "px"; t.style.top = ev.clientY + "px"; t.style.opacity = 1;
                 };
                 svg.onmouseleave = function () { $("tip").style.opacity = 0; };
             }
-            function hookDrag(svg, which, target, axis) {
-                var handle = svg.querySelector(".handle"); if (!handle) return;
-                handle.addEventListener("pointerdown", function (ev) {
-                    ev.preventDefault(); G.drag = { which: which, target: target, axis: axis };
-                    if (handle.setPointerCapture) handle.setPointerCapture(ev.pointerId);
-                });
-            }
-            var pending = null;
-            document.addEventListener("pointermove", function (ev) {
-                if (!G.drag) return;
-                var gg = G[G.drag.which]; if (!gg) return;
-                var c = vbCoord(gg.svg, ev, gg.W, gg.H), v;
-                if (G.drag.axis === "y") v = gg.yMin + (gg.y0 - c.y) / (gg.y0 - gg.y1) * (gg.yMax - gg.yMin);
-                else if (G.drag.which === "band") v = (c.x - gg.x0) / (gg.x1 - gg.x0) * gg.hi;
-                else v = gg.lo + (c.x - gg.x0) / (gg.x1 - gg.x0) * (gg.hi - gg.lo);
-                if (G.drag.target === "need") {
-                    // n = due / (1 + g) + def, so the need moves through debt due
-                    var gr = g("g"), df = g("def");
-                    if (!fin(gr) || !fin(df)) return;
-                    setVal("due_1y", Math.max(0, Math.min(0.4, (v - df) * (1 + gr))));
-                } else {
-                    var s = byId.theta;
-                    setVal("theta", Math.max(s.min, Math.min(s.max, v)));
-                }
-                if (!pending) pending = requestAnimationFrame(function () { pending = null; compute(); });
-            });
-            document.addEventListener("pointerup", function () { G.drag = null; });
 
             // Modal ----------------------------------------------------------------
             function openModal(id) {
